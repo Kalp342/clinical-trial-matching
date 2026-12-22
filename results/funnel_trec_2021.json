@@ -1,0 +1,70 @@
+{
+ "patients": 40,
+ "funnel": {
+  "eligible_total": 2728,
+  "eligible_in_top20": 271,
+  "kept_by_luna_one_verdict": 128,
+  "kept_by_luna_rules": 202,
+  "kept_by_jev_rules": 158,
+  "kept_by_jev_luna_recheck": 209
+ },
+ "accept_rate": {
+  "luna_one_verdict": {
+   "eligible": [
+    140,
+    396
+   ],
+   "excluded": [
+    15,
+    384
+   ],
+   "not_relevant": [
+    8,
+    400
+   ]
+  },
+  "luna_rules": {
+   "eligible": [
+    265,
+    396
+   ],
+   "excluded": [
+    68,
+    384
+   ],
+   "not_relevant": [
+    67,
+    400
+   ]
+  },
+  "jev_rules": {
+   "eligible": [
+    226,
+    396
+   ],
+   "excluded": [
+    57,
+    384
+   ],
+   "not_relevant": [
+    125,
+    400
+   ]
+  },
+  "jev_luna_recheck": {
+   "eligible": [
+    292,
+    396
+   ],
+   "excluded": [
+    93,
+    384
+   ],
+   "not_relevant": [
+    160,
+    400
+   ]
+  }
+ },
+ "rules_per_eligible_trial": 10.808080808080808
+}

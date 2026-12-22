@@ -1,0 +1,398 @@
+{
+ "gpt4_published": {
+  "summary": {
+   "judge": "gpt4_published",
+   "n": 1015,
+   "acc": 0.8729064039408867,
+   "acc_inclusion": 0.898876404494382,
+   "acc_exclusion": 0.858877086494689,
+   "false_reject_n": 14,
+   "false_reject_rate": 0.014256619144602852,
+   "missed_reject_n": 5,
+   "missed_reject_rate": 0.15151515151515152,
+   "n_gold_disqualifying": 33
+  },
+  "by_tag": {
+   "negation": {
+    "n": 126,
+    "acc": 0.9047619047619048
+   },
+   "time_window": {
+    "n": 280,
+    "acc": 0.9
+   },
+   "number_threshold": {
+    "n": 185,
+    "acc": 0.8972972972972973
+   },
+   "age_sex": {
+    "n": 151,
+    "acc": 0.847682119205298
+   },
+   "consent_logistics": {
+    "n": 109,
+    "acc": 0.908256880733945
+   },
+   "other": {
+    "n": 420,
+    "acc": 0.8523809523809524
+   }
+  },
+  "by_gold": {
+   "not enough information": {
+    "n": 293,
+    "acc": 0.8703071672354948
+   },
+   "included": {
+    "n": 150,
+    "acc": 0.9
+   },
+   "not excluded": {
+    "n": 484,
+    "acc": 0.8553719008264463
+   },
+   "not applicable": {
+    "n": 55,
+    "acc": 0.9818181818181818
+   },
+   "not included": {
+    "n": 23,
+    "acc": 0.782608695652174
+   },
+   "excluded": {
+    "n": 10,
+    "acc": 1.0
+   }
+  }
+ },
+ "judge_jev_v1": {
+  "summary": {
+   "judge": "judge_jev_v1",
+   "n": 1015,
+   "acc": 0.5763546798029556,
+   "acc_inclusion": 0.8061797752808989,
+   "acc_exclusion": 0.45220030349013657,
+   "false_reject_n": 41,
+   "false_reject_rate": 0.04175152749490835,
+   "missed_reject_n": 10,
+   "missed_reject_rate": 0.30303030303030304,
+   "n_gold_disqualifying": 33
+  },
+  "by_tag": {
+   "negation": {
+    "n": 126,
+    "acc": 0.6587301587301587
+   },
+   "time_window": {
+    "n": 280,
+    "acc": 0.5392857142857143
+   },
+   "number_threshold": {
+    "n": 185,
+    "acc": 0.6918918918918919
+   },
+   "age_sex": {
+    "n": 151,
+    "acc": 0.6490066225165563
+   },
+   "consent_logistics": {
+    "n": 109,
+    "acc": 0.6788990825688074
+   },
+   "other": {
+    "n": 420,
+    "acc": 0.569047619047619
+   }
+  },
+  "by_gold": {
+   "not enough information": {
+    "n": 293,
+    "acc": 0.8327645051194539
+   },
+   "included": {
+    "n": 150,
+    "acc": 0.8133333333333334
+   },
+   "not excluded": {
+    "n": 484,
+    "acc": 0.38016528925619836
+   },
+   "not applicable": {
+    "n": 55,
+    "acc": 0.21818181818181817
+   },
+   "not included": {
+    "n": 23,
+    "acc": 0.6086956521739131
+   },
+   "excluded": {
+    "n": 10,
+    "acc": 0.9
+   }
+  }
+ },
+ "judge_jev_v2": {
+  "summary": {
+   "judge": "judge_jev_v2",
+   "n": 1015,
+   "acc": 0.7684729064039408,
+   "acc_inclusion": 0.8146067415730337,
+   "acc_exclusion": 0.7435508345978755,
+   "false_reject_n": 35,
+   "false_reject_rate": 0.035641547861507125,
+   "missed_reject_n": 11,
+   "missed_reject_rate": 0.3333333333333333,
+   "n_gold_disqualifying": 33
+  },
+  "by_tag": {
+   "negation": {
+    "n": 126,
+    "acc": 0.7222222222222222
+   },
+   "time_window": {
+    "n": 280,
+    "acc": 0.7928571428571428
+   },
+   "number_threshold": {
+    "n": 185,
+    "acc": 0.745945945945946
+   },
+   "age_sex": {
+    "n": 151,
+    "acc": 0.8013245033112583
+   },
+   "consent_logistics": {
+    "n": 109,
+    "acc": 0.7889908256880734
+   },
+   "other": {
+    "n": 420,
+    "acc": 0.7880952380952381
+   }
+  },
+  "by_gold": {
+   "not enough information": {
+    "n": 293,
+    "acc": 0.6860068259385665
+   },
+   "included": {
+    "n": 150,
+    "acc": 0.8866666666666667
+   },
+   "not excluded": {
+    "n": 484,
+    "acc": 0.8181818181818182
+   },
+   "not applicable": {
+    "n": 55,
+    "acc": 0.509090909090909
+   },
+   "not included": {
+    "n": 23,
+    "acc": 0.5652173913043478
+   },
+   "excluded": {
+    "n": 10,
+    "acc": 0.9
+   }
+  }
+ },
+ "judge_jev_v3": {
+  "summary": {
+   "judge": "judge_jev_v3",
+   "n": 1015,
+   "acc": 0.7487684729064039,
+   "acc_inclusion": 0.8061797752808989,
+   "acc_exclusion": 0.7177541729893778,
+   "false_reject_n": 37,
+   "false_reject_rate": 0.03767820773930754,
+   "missed_reject_n": 14,
+   "missed_reject_rate": 0.42424242424242425,
+   "n_gold_disqualifying": 33
+  },
+  "by_tag": {
+   "negation": {
+    "n": 126,
+    "acc": 0.7142857142857143
+   },
+   "time_window": {
+    "n": 280,
+    "acc": 0.775
+   },
+   "number_threshold": {
+    "n": 185,
+    "acc": 0.7351351351351352
+   },
+   "age_sex": {
+    "n": 151,
+    "acc": 0.7748344370860927
+   },
+   "consent_logistics": {
+    "n": 109,
+    "acc": 0.7614678899082569
+   },
+   "other": {
+    "n": 420,
+    "acc": 0.7571428571428571
+   }
+  },
+  "by_gold": {
+   "not enough information": {
+    "n": 293,
+    "acc": 0.6996587030716723
+   },
+   "included": {
+    "n": 150,
+    "acc": 0.8733333333333333
+   },
+   "not excluded": {
+    "n": 484,
+    "acc": 0.7789256198347108
+   },
+   "not applicable": {
+    "n": 55,
+    "acc": 0.509090909090909
+   },
+   "not included": {
+    "n": 23,
+    "acc": 0.43478260869565216
+   },
+   "excluded": {
+    "n": 10,
+    "acc": 0.9
+   }
+  }
+ },
+ "judge_luna": {
+  "summary": {
+   "judge": "judge_luna",
+   "n": 1015,
+   "acc": 0.7566502463054188,
+   "acc_inclusion": 0.75,
+   "acc_exclusion": 0.7602427921092565,
+   "false_reject_n": 53,
+   "false_reject_rate": 0.0539714867617108,
+   "missed_reject_n": 8,
+   "missed_reject_rate": 0.24242424242424243,
+   "n_gold_disqualifying": 33
+  },
+  "by_tag": {
+   "negation": {
+    "n": 126,
+    "acc": 0.7142857142857143
+   },
+   "time_window": {
+    "n": 280,
+    "acc": 0.7535714285714286
+   },
+   "number_threshold": {
+    "n": 185,
+    "acc": 0.7783783783783784
+   },
+   "age_sex": {
+    "n": 151,
+    "acc": 0.7880794701986755
+   },
+   "consent_logistics": {
+    "n": 109,
+    "acc": 0.7431192660550459
+   },
+   "other": {
+    "n": 420,
+    "acc": 0.7642857142857142
+   }
+  },
+  "by_gold": {
+   "not enough information": {
+    "n": 293,
+    "acc": 0.6416382252559727
+   },
+   "included": {
+    "n": 150,
+    "acc": 0.7933333333333333
+   },
+   "not excluded": {
+    "n": 484,
+    "acc": 0.8367768595041323
+   },
+   "not applicable": {
+    "n": 55,
+    "acc": 0.5636363636363636
+   },
+   "not included": {
+    "n": 23,
+    "acc": 0.6956521739130435
+   },
+   "excluded": {
+    "n": 10,
+    "acc": 0.9
+   }
+  }
+ },
+ "judge_luna_v2": {
+  "summary": {
+   "judge": "judge_luna_v2",
+   "n": 1013,
+   "acc": 0.5508390918065152,
+   "acc_inclusion": 0.7865168539325843,
+   "acc_exclusion": 0.4231354642313546,
+   "false_reject_n": 35,
+   "false_reject_rate": 0.03571428571428571,
+   "missed_reject_n": 13,
+   "missed_reject_rate": 0.3939393939393939,
+   "n_gold_disqualifying": 33
+  },
+  "by_tag": {
+   "negation": {
+    "n": 126,
+    "acc": 0.6507936507936508
+   },
+   "time_window": {
+    "n": 280,
+    "acc": 0.4928571428571429
+   },
+   "number_threshold": {
+    "n": 185,
+    "acc": 0.6756756756756757
+   },
+   "age_sex": {
+    "n": 150,
+    "acc": 0.7333333333333333
+   },
+   "consent_logistics": {
+    "n": 109,
+    "acc": 0.6330275229357798
+   },
+   "other": {
+    "n": 419,
+    "acc": 0.4964200477326969
+   }
+  },
+  "by_gold": {
+   "not enough information": {
+    "n": 293,
+    "acc": 0.8907849829351536
+   },
+   "included": {
+    "n": 150,
+    "acc": 0.72
+   },
+   "not excluded": {
+    "n": 482,
+    "acc": 0.2946058091286307
+   },
+   "not applicable": {
+    "n": 55,
+    "acc": 0.4909090909090909
+   },
+   "not included": {
+    "n": 23,
+    "acc": 0.5217391304347826
+   },
+   "excluded": {
+    "n": 10,
+    "acc": 0.8
+   }
+  }
+ }
+}

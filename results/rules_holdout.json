@@ -1,0 +1,265 @@
+{
+ "patients": {
+  "tune": 26,
+  "test": 27
+ },
+ "judges": {
+  "GPT-4 (TrialGPT paper)": {
+   "tune": {
+    "n": 542,
+    "exact": 0.8985239852398524,
+    "decision": 0.974169741697417,
+    "wrong_rejections": 4,
+    "missed_rejections": 3
+   },
+   "test": {
+    "n": 473,
+    "exact": 0.8435517970401691,
+    "decision": 0.9556025369978859,
+    "wrong_rejections": 10,
+    "missed_rejections": 2
+   }
+  },
+  "Jev v1 option names only": {
+   "tune": {
+    "n": 542,
+    "exact": 0.5682656826568265,
+    "decision": 0.915129151291513,
+    "wrong_rejections": 20,
+    "missed_rejections": 5
+   },
+   "test": {
+    "n": 473,
+    "exact": 0.5856236786469344,
+    "decision": 0.9112050739957717,
+    "wrong_rejections": 21,
+    "missed_rejections": 5
+   }
+  },
+  "Jev v2 options with definitions": {
+   "tune": {
+    "n": 542,
+    "exact": 0.7915129151291513,
+    "decision": 0.9298892988929889,
+    "wrong_rejections": 17,
+    "missed_rejections": 6
+   },
+   "test": {
+    "n": 473,
+    "exact": 0.7420718816067653,
+    "decision": 0.9175475687103594,
+    "wrong_rejections": 18,
+    "missed_rejections": 5
+   }
+  },
+  "Jev v3 stricter wording": {
+   "tune": {
+    "n": 542,
+    "exact": 0.7564575645756457,
+    "decision": 0.922509225092251,
+    "wrong_rejections": 17,
+    "missed_rejections": 9
+   },
+   "test": {
+    "n": 473,
+    "exact": 0.7399577167019028,
+    "decision": 0.9133192389006343,
+    "wrong_rejections": 20,
+    "missed_rejections": 5
+   }
+  },
+  "Luna v1": {
+   "tune": {
+    "n": 542,
+    "exact": 0.7749077490774908,
+    "decision": 0.9077490774907749,
+    "wrong_rejections": 30,
+    "missed_rejections": 4
+   },
+   "test": {
+    "n": 473,
+    "exact": 0.7357293868921776,
+    "decision": 0.9027484143763214,
+    "wrong_rejections": 23,
+    "missed_rejections": 4
+   }
+  },
+  "Luna v2 strict": {
+   "tune": {
+    "n": 542,
+    "exact": 0.5350553505535055,
+    "decision": 0.9095940959409594,
+    "wrong_rejections": 20,
+    "missed_rejections": 8
+   },
+   "test": {
+    "n": 471,
+    "exact": 0.5690021231422505,
+    "decision": 0.9235668789808917,
+    "wrong_rejections": 15,
+    "missed_rejections": 5
+   }
+  }
+ },
+ "selective": {
+  "confidence below threshold": {
+   "tau_chosen_on_tune": 0.55,
+   "tune": {
+    "n": 542,
+    "exact": 0.8247232472324724,
+    "decision": 0.9391143911439115,
+    "wrong_rejections": 14,
+    "missed_rejections": 5,
+    "escalated": 0.22509225092250923
+   },
+   "test": {
+    "n": 473,
+    "exact": 0.7610993657505285,
+    "decision": 0.9175475687103594,
+    "wrong_rejections": 15,
+    "missed_rejections": 5,
+    "escalated": 0.22410147991543342
+   }
+  },
+  "every Jev rejection": {
+   "tune": {
+    "n": 542,
+    "exact": 0.7970479704797048,
+    "decision": 0.9372693726937269,
+    "wrong_rejections": 11,
+    "missed_rejections": 8,
+    "escalated": 0.06088560885608856
+   },
+   "test": {
+    "n": 473,
+    "exact": 0.7568710359408034,
+    "decision": 0.9365750528541226,
+    "wrong_rejections": 8,
+    "missed_rejections": 5,
+    "escalated": 0.0507399577167019
+   }
+  },
+  "Jev only": {
+   "tune": {
+    "n": 542,
+    "exact": 0.7915129151291513,
+    "decision": 0.9298892988929889,
+    "wrong_rejections": 17,
+    "missed_rejections": 6,
+    "escalated": 0.0
+   },
+   "test": {
+    "n": 473,
+    "exact": 0.7420718816067653,
+    "decision": 0.9175475687103594,
+    "wrong_rejections": 18,
+    "missed_rejections": 5,
+    "escalated": 0.0
+   }
+  },
+  "Luna only": {
+   "tune": {
+    "n": 542,
+    "exact": 0.7749077490774908,
+    "decision": 0.9077490774907749,
+    "wrong_rejections": 30,
+    "missed_rejections": 4,
+    "escalated": 1.0
+   },
+   "test": {
+    "n": 473,
+    "exact": 0.7357293868921776,
+    "decision": 0.9027484143763214,
+    "wrong_rejections": 23,
+    "missed_rejections": 4,
+    "escalated": 1.0
+   }
+  }
+ },
+ "where_luna_helps": {
+  "confidence < 0.5": {
+   "tune": {
+    "n": 99,
+    "jev": 0.5757575757575758,
+    "luna": 0.7272727272727273
+   },
+   "test": {
+    "n": 86,
+    "jev": 0.4418604651162791,
+    "luna": 0.5348837209302325
+   }
+  },
+  "confidence 0.5 to 0.9": {
+   "tune": {
+    "n": 303,
+    "jev": 0.7953795379537953,
+    "luna": 0.7557755775577558
+   },
+   "test": {
+    "n": 256,
+    "jev": 0.7578125,
+    "luna": 0.7421875
+   }
+  },
+  "confidence >= 0.9": {
+   "tune": {
+    "n": 140,
+    "jev": 0.9357142857142857,
+    "luna": 0.85
+   },
+   "test": {
+    "n": 131,
+    "jev": 0.9083969465648855,
+    "luna": 0.8549618320610687
+   }
+  },
+  "inclusion rules": {
+   "tune": {
+    "n": 193,
+    "jev": 0.8341968911917098,
+    "luna": 0.7668393782383419
+   },
+   "test": {
+    "n": 163,
+    "jev": 0.7914110429447853,
+    "luna": 0.7300613496932515
+   }
+  },
+  "exclusion rules": {
+   "tune": {
+    "n": 349,
+    "jev": 0.7679083094555874,
+    "luna": 0.7793696275071633
+   },
+   "test": {
+    "n": 310,
+    "jev": 0.7161290322580646,
+    "luna": 0.7387096774193549
+   }
+  },
+  "Jev says reject": {
+   "tune": {
+    "n": 33,
+    "jev": 0.48484848484848486,
+    "luna": 0.5757575757575758
+   },
+   "test": {
+    "n": 24,
+    "jev": 0.25,
+    "luna": 0.5416666666666666
+   }
+  },
+  "negation rules": {
+   "tune": {
+    "n": 64,
+    "jev": 0.71875,
+    "luna": 0.734375
+   },
+   "test": {
+    "n": 62,
+    "jev": 0.7258064516129032,
+    "luna": 0.6935483870967742
+   }
+  }
+ }
+}
