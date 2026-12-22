@@ -1,0 +1,1176 @@
+{
+ "trec-20211": {
+  "summary": "A 45-year-old man has an unresectable anaplastic astrocytoma of the thoracolumbar spinal cord/conus medullaris, previously treated with radiation, temozolomide, irinotecan, and bevacizumab. He has severe lower-extremity weakness and urinary retention requiring a Foley catheter.",
+  "conditions": [
+   "Spinal cord anaplastic astrocytoma",
+   "Recurrent or refractory astrocytoma",
+   "Spinal cord glioma",
+   "Conus medullaris tumor",
+   "High-grade glioma",
+   "Intramedullary spinal cord tumor",
+   "Adult glioma",
+   "Progressive lower-extremity weakness",
+   "Paraparesis",
+   "Neurogenic bladder",
+   "Urinary retention",
+   "Radiation-refractory glioma",
+   "Temozolomide-treated glioma",
+   "Bevacizumab-treated glioma",
+   "Irinotecan-treated glioma",
+   "Thoracolumbar spinal tumor",
+   "Spinal cord neoplasm",
+   "Chronic cancer-related pain",
+   "Hypertension"
+  ]
+ },
+ "trec-20212": {
+  "summary": "A 48-year-old man has critical severe aortic stenosis due to a bicuspid aortic valve, with severe LV systolic dysfunction (EF 25%) and worsening dyspnea and peripheral edema consistent with decompensated heart failure. Additional findings include aortic regurgitation, ascending aortic dilation, mild pulmonary hypertension, hypertension, hyperlipidemia, tobacco use, and mild bilateral carotid atherosclerosis.",
+  "conditions": [
+   "Severe aortic stenosis",
+   "Bicuspid aortic valve",
+   "Heart failure with reduced ejection fraction",
+   "Left ventricular systolic dysfunction",
+   "Decompensated heart failure",
+   "Aortic regurgitation",
+   "Ascending aortic dilation",
+   "Valvular heart disease",
+   "Pulmonary hypertension",
+   "Hypertension",
+   "Carotid atherosclerosis",
+   "Hyperlipidemia",
+   "Tobacco use"
+  ]
+ },
+ "trec-20213": {
+  "summary": "A 32-year-old woman had a sudden severe headache with intraventricular hemorrhage and an angiographically identified left temporal cerebral arteriovenous malformation (AVM), suspected to be the bleeding source. Her headache improved with medication, and she was discharged home ambulatory.",
+  "conditions": [
+   "Cerebral arteriovenous malformation",
+   "Intraventricular hemorrhage",
+   "Ruptured cerebral arteriovenous malformation",
+   "Intracranial hemorrhage",
+   "Cerebral hemorrhage",
+   "Thunderclap headache",
+   "Acute headache"
+  ]
+ },
+ "trec-20214": {
+  "summary": "A 44-year-old woman has Burkitt lymphoma involving the pericardium and right atrium, presenting with a large pericardial effusion; bone marrow and CSF evaluations were negative. Her history also includes hypertension, obesity, PCOS, and prior venous thrombosis with IVC filter placement, as well as remote CNS infection with residual neurologic deficits.",
+  "conditions": [
+   "Burkitt lymphoma",
+   "Primary cardiac lymphoma",
+   "Pericardial lymphoma",
+   "Right atrial lymphoma",
+   "MYC-rearranged B-cell lymphoma",
+   "Pericardial effusion",
+   "Extranodal lymphoma",
+   "Non-Hodgkin lymphoma",
+   "Hypertension",
+   "Obesity",
+   "Polycystic ovary syndrome",
+   "Deep vein thrombosis",
+   "History of venous thromboembolism",
+   "IVC filter",
+   "History of stroke",
+   "History of intracranial hemorrhage",
+   "History of seizure",
+   "History of encephalitis",
+   "History of meningitis",
+   "CSF leak",
+   "Migraine"
+  ]
+ },
+ "trec-20215": {
+  "summary": "A 74-year-old man with severe bilateral internal carotid artery stenosis (80% right, 90% left), carotid bruits, and occasional dizziness, with a remote stroke but no current focal neurologic deficits. He also has extensive atherosclerotic disease, including CAD after CABG and moderate-to-severe peripheral vascular disease, as well as hypertension and type 2 diabetes.",
+  "conditions": [
+   "Bilateral carotid artery stenosis",
+   "Severe carotid artery stenosis",
+   "Asymptomatic carotid stenosis",
+   "Carotid atherosclerosis",
+   "Carotid artery disease",
+   "History of ischemic stroke",
+   "Cerebrovascular disease",
+   "Peripheral arterial disease",
+   "Coronary artery disease",
+   "History of coronary artery bypass grafting",
+   "Type 2 diabetes mellitus",
+   "Hypertension",
+   "Hyperlipidemia",
+   "Diabetic peripheral neuropathy",
+   "Diabetic retinopathy",
+   "Anemia",
+   "Proteinuria",
+   "Thyroid nodule",
+   "Osteoarthritis",
+   "Low back pain",
+   "History of colon polyps",
+   "Cataract"
+  ]
+ },
+ "trec-20216": {
+  "summary": "A 55-year-old woman with end-stage renal disease on dialysis has recurrent Clostridioides difficile infection after recent antibiotic exposure. The current episode caused severe diarrhea, leukocytosis, and septic shock requiring vasopressors, and was treated with an extended course of oral vancomycin and metronidazole.",
+  "conditions": [
+   "Recurrent Clostridioides difficile infection",
+   "Severe Clostridioides difficile infection",
+   "Fulminant Clostridioides difficile infection",
+   "Clostridioides difficile-associated diarrhea",
+   "End-stage renal disease",
+   "Hemodialysis",
+   "Peritoneal dialysis",
+   "Sepsis",
+   "Septic shock",
+   "Antibiotic-associated diarrhea"
+  ]
+ },
+ "trec-20217": {
+  "summary": "A 60-year-old man has hepatitis C\u2013related cirrhosis with portal hypertension, esophageal varices, and a recent episode of upper gastrointestinal bleeding from NSAID-induced gastritis. He developed probable hepatic encephalopathy, with rising bilirubin and AFP raising concern for worsening liver disease or hepatocellular carcinoma.",
+  "conditions": [
+   "Hepatitis C\u2013related cirrhosis",
+   "Hepatocellular carcinoma (suspected)",
+   "Hepatic encephalopathy",
+   "Chronic hepatitis C",
+   "Portal hypertension",
+   "Esophageal varices",
+   "Hyperbilirubinemia",
+   "Elevated alpha-fetoprotein",
+   "Upper gastrointestinal bleeding",
+   "NSAID-induced gastritis",
+   "Portal hypertensive gastropathy",
+   "Systemic hypertension"
+  ]
+ },
+ "trec-20218": {
+  "summary": "A 57-year-old man has relapsed, treatment-refractory chronic lymphocytic leukemia (CLL) with bulky lymphadenopathy, now complicated by biopsy-confirmed Richter transformation to large-cell lymphoma. He has received multiple prior chemoimmunotherapy regimens and alemtuzumab, with limited response of his lymphadenopathy.",
+  "conditions": [
+   "Richter transformation",
+   "Chronic lymphocytic leukemia",
+   "Diffuse large B-cell lymphoma",
+   "Relapsed or refractory CLL",
+   "Relapsed or refractory large B-cell lymphoma",
+   "Small lymphocytic lymphoma",
+   "Aggressive B-cell lymphoma",
+   "Bulky lymphadenopathy"
+  ]
+ },
+ "trec-20219": {
+  "summary": "A 41-year-old man with longstanding focal epilepsy with secondary generalization, likely related to perinatal anoxic brain injury and left temporal atrophy, had a breakthrough convulsive seizure after phenytoin was tapered. He also has severe intellectual disability, congestive heart failure, and depression.",
+  "conditions": [
+   "Focal epilepsy",
+   "Epilepsy with focal to bilateral tonic-clonic seizures",
+   "Breakthrough seizure",
+   "Structural epilepsy",
+   "Temporal lobe epilepsy",
+   "Anoxic brain injury",
+   "Intellectual disability",
+   "Generalized convulsive seizure",
+   "Antiseizure medication withdrawal",
+   "Congestive heart failure",
+   "Depression",
+   "Cerebral atrophy"
+  ]
+ },
+ "trec-202110": {
+  "summary": "A 22-year-old woman with a five-year history of systemic mastocytosis has had recurrent flushing and tachycardia episodes, with elevated serum tryptase and increased flare frequency despite a prednisone taper. She improved with intravenous corticosteroids and diphenhydramine; aspirin challenge caused an adverse reaction.",
+  "conditions": [
+   "Systemic mastocytosis",
+   "Recurrent mast cell mediator symptoms",
+   "Mast cell activation",
+   "Elevated serum tryptase",
+   "Recurrent flushing",
+   "Tachycardia",
+   "Corticosteroid-dependent mastocytosis",
+   "Aspirin intolerance"
+  ]
+ },
+ "trec-202111": {
+  "summary": "A 75-year-old man has metastatic papillary thyroid cancer involving lymph nodes and adrenal glands, previously treated with neck-mass resection, external-beam radiation, and radioactive iodine; thyroidectomy was not feasible. He now has worsening solid-food dysphagia, poor oral intake, substantial recent weight loss, and lethargy.",
+  "conditions": [
+   "Metastatic papillary thyroid carcinoma",
+   "Advanced differentiated thyroid carcinoma",
+   "Unresectable thyroid carcinoma",
+   "Recurrent thyroid carcinoma",
+   "Radioactive iodine-treated thyroid carcinoma",
+   "Thyroid cancer with lymph node metastases",
+   "Thyroid cancer with adrenal metastases",
+   "Locally advanced thyroid cancer",
+   "Neck mass",
+   "Dysphagia",
+   "Cancer-associated weight loss",
+   "Poor oral intake",
+   "Cancer-related cachexia",
+   "Lethargy",
+   "Prior external-beam radiotherapy",
+   "Prior radioactive iodine therapy"
+  ]
+ },
+ "trec-202112": {
+  "summary": "A 34-year-old woman with Marfan syndrome has symptomatic severe mitral regurgitation due to mitral valve prolapse and is now willing to undergo mitral valve repair or replacement. Left ventricular ejection fraction is preserved at 65%.",
+  "conditions": [
+   "Severe mitral regurgitation",
+   "Mitral valve prolapse",
+   "Marfan syndrome",
+   "Mitral valve repair",
+   "Mitral valve replacement",
+   "Valvular heart disease",
+   "Gastroesophageal reflux disease",
+   "Obesity",
+   "Hypertension",
+   "History of gestational diabetes"
+  ]
+ },
+ "trec-202113": {
+  "summary": "A 62-year-old man with post-stroke neurogenic bladder and a chronic suprapubic catheter has recurrent complicated UTIs, including a recent episode of urosepsis, and significant leakage around the catheter site. Other relevant conditions include a non-obstructing left ureteral stone, insulin-dependent diabetes, SLE with transverse myelitis, and a history of marginal zone lymphoma.",
+  "conditions": [
+   "Recurrent complicated urinary tract infection",
+   "Catheter-associated urinary tract infection",
+   "Urosepsis",
+   "Neurogenic bladder",
+   "Chronic suprapubic catheterization",
+   "Suprapubic catheter leakage",
+   "Recurrent Pseudomonas urinary tract infection",
+   "Recurrent Klebsiella urinary tract infection",
+   "Recurrent Enterococcus urinary tract infection",
+   "Urinary incontinence",
+   "Ureteral calculus",
+   "Benign prostatic hyperplasia",
+   "Insulin-dependent diabetes mellitus",
+   "History of stroke",
+   "Systemic lupus erythematosus",
+   "Transverse myelitis",
+   "Cryoglobulinemia",
+   "Hepatitis C",
+   "Marginal zone lymphoma",
+   "History of non-Hodgkin lymphoma",
+   "Hypertension",
+   "Bell palsy",
+   "Fungal esophagitis",
+   "Partial bowel obstruction",
+   "Colostomy status"
+  ]
+ },
+ "trec-202114": {
+  "summary": "A 70-year-old with severe COPD and chronic oxygen dependence, obstructive sleep apnea, and obesity hypoventilation presents with acute hypoxemia and altered mental status, concerning for acute-on-chronic respiratory failure. Increased leg edema and weight gain also raise concern for decompensated heart failure with preserved ejection fraction.",
+  "conditions": [
+   "Acute-on-chronic respiratory failure",
+   "Chronic obstructive pulmonary disease",
+   "Obesity hypoventilation syndrome",
+   "Obstructive sleep apnea",
+   "Acute decompensated heart failure with preserved ejection fraction",
+   "Hypoxemia",
+   "Acute encephalopathy",
+   "Chronic respiratory failure with oxygen dependence",
+   "Coronary artery disease",
+   "Type 2 diabetes mellitus",
+   "Obesity",
+   "Ventricular tachycardia",
+   "Implantable cardioverter-defibrillator",
+   "Aortic stenosis",
+   "Hypothyroidism",
+   "Schizophrenia"
+  ]
+ },
+ "trec-202115": {
+  "summary": "A 70-year-old woman has biopsy-confirmed pancreatic adenocarcinoma and a suspected diverticular abscess or infected collection near the splenic flexure, presenting with fever, rigors, and abdominal pain. Her comorbidities include coronary artery disease, atrial fibrillation, chronic kidney disease, hypertension, hyperlipidemia, mitral valve prolapse, anemia, and possible hypothyroidism.",
+  "conditions": [
+   "Pancreatic adenocarcinoma",
+   "Pancreatic cancer",
+   "Intra-abdominal abscess",
+   "Complicated diverticulitis",
+   "Abdominal infection",
+   "Fever",
+   "Abdominal pain",
+   "Chronic kidney disease",
+   "Coronary artery disease",
+   "Atrial fibrillation",
+   "Hypertension",
+   "Hyperlipidemia",
+   "Mitral valve prolapse",
+   "Anemia",
+   "Hypothyroidism"
+  ]
+ },
+ "trec-202116": {
+  "summary": "A 79-year-old woman has severe chronic hypoxemia and dyspnea requiring 5 L/min home oxygen, with pulmonary hypertension attributed to longstanding atrial septal defect and COPD. She also has diastolic heart failure and obstructive sleep apnea; she tolerated an empiric sildenafil trial and plans outpatient treatment.",
+  "conditions": [
+   "Pulmonary hypertension",
+   "Pulmonary hypertension associated with congenital heart disease",
+   "Pulmonary arterial hypertension",
+   "Chronic obstructive pulmonary disease",
+   "Chronic hypoxemic respiratory failure",
+   "Dyspnea",
+   "Heart failure with preserved ejection fraction",
+   "Atrial septal defect",
+   "Hypoxemia",
+   "Oxygen dependence",
+   "Obstructive sleep apnea",
+   "Pulmonary hypertension due to lung disease",
+   "Pulmonary hypertension due to left heart disease",
+   "Sildenafil therapy",
+   "Chronic respiratory failure",
+   "Mitral regurgitation",
+   "Cardiac pacemaker",
+   "Anemia",
+   "Hypothyroidism"
+  ]
+ },
+ "trec-202117": {
+  "summary": "64-year-old woman with relapsed multiple myeloma after autologous and allogeneic stem cell transplants, with systemic amyloidosis involving the heart, lungs, tongue, and bladder. She has end-stage renal disease on hemodialysis and was recently treated for hypercalcemia; she now presents with malaise, weakness, and generalized body aches.",
+  "conditions": [
+   "Relapsed multiple myeloma",
+   "Refractory multiple myeloma",
+   "Systemic AL amyloidosis",
+   "Cardiac amyloidosis",
+   "End-stage renal disease",
+   "Multiple myeloma after allogeneic stem cell transplant",
+   "Multiple myeloma after autologous stem cell transplant",
+   "Pulmonary amyloidosis",
+   "Renal amyloidosis",
+   "Hypercalcemia of malignancy",
+   "Dialysis dependence",
+   "Tongue amyloidosis",
+   "Bladder amyloidosis",
+   "Multiple myeloma with renal impairment",
+   "Malaise",
+   "Generalized weakness",
+   "Myalgia"
+  ]
+ },
+ "trec-202118": {
+  "summary": "A 78-year-old man with prior BPH procedures and suprapubic prostatectomy has a severe bulbar urethral stricture causing urinary retention and difficult catheterization. Urology recommends surgical repair once he is medically stable.",
+  "conditions": [
+   "Bulbar urethral stricture",
+   "Urethral stricture disease",
+   "Urinary retention",
+   "Difficult urinary catheterization",
+   "Benign prostatic hyperplasia",
+   "Prior prostate surgery"
+  ]
+ },
+ "trec-202119": {
+  "summary": "A 65-year-old man with coronary artery disease and prior myocardial infarction has recurrent sustained monomorphic ventricular tachycardia associated with syncope and a brief episode of unresponsiveness requiring CPR. A symptomatic bradycardic episode was also recorded; he is being evaluated for ischemia and electrophysiologic treatment.",
+  "conditions": [
+   "Sustained ventricular tachycardia",
+   "Syncope",
+   "Sudden cardiac arrest",
+   "Coronary artery disease",
+   "Prior myocardial infarction",
+   "Bradycardia",
+   "Ventricular arrhythmia",
+   "Presyncope",
+   "Cardiac arrhythmia",
+   "Hyperlipidemia",
+   "Hypertension"
+  ]
+ },
+ "trec-202120": {
+  "summary": "A 35-year-old woman has biochemically confirmed acromegaly from a noninvasive pituitary macroadenoma and is receiving stable octreotide LAR. Associated problems include elevated testosterone with hirsutism and acne, irregular menstruation, nipple discharge, headaches, and symptoms suggestive of sleep-disordered breathing.",
+  "conditions": [
+   "Acromegaly",
+   "Growth hormone-secreting pituitary adenoma",
+   "Pituitary macroadenoma",
+   "Somatotroph adenoma",
+   "Elevated insulin-like growth factor 1",
+   "Octreotide-treated acromegaly",
+   "Hyperandrogenism",
+   "Hirsutism",
+   "Menstrual irregularity",
+   "Galactorrhea",
+   "Hyperprolactinemia",
+   "Obstructive sleep apnea",
+   "Headache",
+   "Prognathism",
+   "Soft tissue overgrowth",
+   "Hyperhidrosis",
+   "Acne",
+   "Pituitary neuroendocrine tumor"
+  ]
+ },
+ "trec-202121": {
+  "summary": "A 57-year-old man presents with acute pancreatitis, with marked abdominal pain, vomiting, elevated amylase and inflammatory markers, and no obstruction on imaging. Heavy alcohol use is a likely contributor; he also has hyperglycemia and a history of heavy smoking.",
+  "conditions": [
+   "Acute pancreatitis",
+   "Alcohol-induced pancreatitis",
+   "Alcohol use disorder",
+   "Hyperglycemia",
+   "Diabetes mellitus",
+   "Tobacco use disorder"
+  ]
+ },
+ "trec-202122": {
+  "summary": "A 31-year-old woman has acute right lower-quadrant pain, focal tenderness and guarding, and leukocytosis. CT findings indicate acute uncomplicated, nonperforated appendicitis; she is a candidate for laparoscopic appendectomy.",
+  "conditions": [
+   "Acute appendicitis",
+   "Uncomplicated appendicitis",
+   "Nonperforated appendicitis",
+   "Laparoscopic appendectomy",
+   "Right lower-quadrant abdominal pain",
+   "Appendiceal inflammation",
+   "Leukocytosis",
+   "Postoperative pain"
+  ]
+ },
+ "trec-202123": {
+  "summary": "A 39-year-old man has poorly controlled asthma with recent worsening symptoms, increased oral corticosteroid use, and reduced FEV\u2081 despite high-dose inhaled corticosteroid/LABA therapy. Symptoms reliably worsen at work and improve away from work, suggesting occupational asthma or work-exacerbated asthma; he also has seasonal allergic rhinitis.",
+  "conditions": [
+   "Occupational asthma",
+   "Work-exacerbated asthma",
+   "Uncontrolled asthma",
+   "Moderate-to-severe persistent asthma",
+   "Acute asthma exacerbation",
+   "Asthma with airflow obstruction",
+   "Corticosteroid-dependent asthma",
+   "Allergic asthma",
+   "Occupational allergen exposure",
+   "Occupational irritant exposure",
+   "Seasonal allergic rhinitis"
+  ]
+ },
+ "trec-202124": {
+  "summary": "A 55-year-old man has nine months of moderate lower urinary tract symptoms, with an enlarged prostate and reduced peak urinary flow, consistent with benign prostatic enlargement causing possible bladder outlet obstruction. Urinalysis and culture show no evidence of urinary infection; the reported WBC count of 135,000/mm\u00b3 is markedly abnormal and should be verified clinically.",
+  "conditions": [
+   "Benign prostatic hyperplasia",
+   "Male lower urinary tract symptoms",
+   "Benign prostatic enlargement",
+   "Bladder outlet obstruction",
+   "Urinary hesitancy",
+   "Urinary frequency",
+   "Urinary urgency",
+   "Weak urinary stream",
+   "Incomplete bladder emptying",
+   "Intermittent urinary stream",
+   "Reduced maximum urinary flow rate",
+   "Elevated postvoid residual urine"
+  ]
+ },
+ "trec-202125": {
+  "summary": "A 42-year-old postmenopausal woman has invasive ductal carcinoma of the breast, treated with lumpectomy with clear margins. The tumor is HER2-positive and ER/PR-negative, with one positive axillary lymph node and no documented distant disease.",
+  "conditions": [
+   "HER2-positive breast cancer",
+   "Invasive ductal breast carcinoma",
+   "Node-positive breast cancer",
+   "Estrogen receptor-negative breast cancer",
+   "Progesterone receptor-negative breast cancer",
+   "Early-stage breast cancer",
+   "Adjuvant breast cancer therapy"
+  ]
+ },
+ "trec-202126": {
+  "summary": "A 45-year-old woman has recurrent postprandial epigastric and right upper quadrant pain with gallstones and biliary sludge on ultrasound. Fever, tachycardia, leukocytosis, and localized tenderness raise concern for acute calculous cholecystitis; elective cholecystectomy has been recommended.",
+  "conditions": [
+   "Acute calculous cholecystitis",
+   "Symptomatic cholelithiasis",
+   "Biliary colic",
+   "Gallbladder disease",
+   "Laparoscopic cholecystectomy",
+   "Hypercholesterolemia"
+  ]
+ },
+ "trec-202127": {
+  "summary": "A 53-year-old man has chronic, RNA-positive hepatitis C with biopsy findings of chronic viral hepatitis and is receiving interferon/ribavirin plus direct-acting antiviral therapy. No hepatocellular carcinoma or clinical evidence of decompensated liver disease is reported.",
+  "conditions": [
+   "Chronic hepatitis C",
+   "HCV viremia",
+   "Treatment-experienced hepatitis C",
+   "Chronic viral hepatitis",
+   "Hepatic inflammation",
+   "Antiviral therapy for hepatitis C"
+  ]
+ },
+ "trec-202128": {
+  "summary": "A 60-year-old man with established COPD and ongoing cigarette smoking presents with acutely worsening shortness of breath, tachypnea, and oxygen saturation of 90%, consistent with a possible acute COPD exacerbation. He also has severe obesity and benign prostatic hyperplasia.",
+  "conditions": [
+   "Acute exacerbation of chronic obstructive pulmonary disease",
+   "Chronic obstructive pulmonary disease",
+   "Dyspnea",
+   "Hypoxemia",
+   "Tobacco use",
+   "Airflow obstruction",
+   "Obesity",
+   "Benign prostatic hyperplasia"
+  ]
+ },
+ "trec-202129": {
+  "summary": "A 24-year-old man with 11 years of type 1 diabetes has markedly poor glycemic control (A1c 11.3%) after going without insulin and diabetes supplies for three days while homeless. He has a history of recurrent diabetic ketoacidosis but currently has no laboratory evidence of DKA or significant renal or liver impairment.",
+  "conditions": [
+   "Type 1 diabetes mellitus",
+   "Poorly controlled diabetes mellitus",
+   "Hyperglycemia",
+   "Insulin dependence",
+   "Recurrent diabetic ketoacidosis",
+   "Insulin omission",
+   "Medication nonadherence",
+   "Homelessness",
+   "Limited access to insulin",
+   "Limited access to diabetes supplies",
+   "Elevated hemoglobin A1c",
+   "Young adult diabetes"
+  ]
+ },
+ "trec-202130": {
+  "summary": "A 33-year-old woman has Hashimoto\u2019s thyroiditis with previously overt hypothyroidism, now treated with levothyroxine and reported thyroid tests in the normal range except for persistent anti-TPO positivity. She remains overweight (BMI 31); her fatigue and menstrual spotting improved with treatment.",
+  "conditions": [
+   "Hashimoto thyroiditis",
+   "Autoimmune thyroid disease",
+   "Primary hypothyroidism",
+   "Obesity",
+   "Elevated thyroid peroxidase antibodies",
+   "Menstrual irregularity",
+   "Abnormal uterine bleeding",
+   "Fatigue"
+  ]
+ },
+ "trec-202131": {
+  "summary": "A 37-year-old woman has stage IB cervical cancer and tests positive for HPV-16. Radical hysterectomy has been offered; she also has a substantial smoking history and frequent alcohol use.",
+  "conditions": [
+   "Stage IB cervical cancer",
+   "HPV-16 infection",
+   "Early-stage cervical carcinoma",
+   "Tobacco use"
+  ]
+ },
+ "trec-202132": {
+  "summary": "A 17-year-old boy has Shiga toxin\u2013producing E. coli gastroenteritis complicated by hemolytic uremic syndrome (HUS), with microangiopathic hemolytic anemia, thrombocytopenia, and acute kidney injury. He has no known underlying conditions or medication exposure.",
+  "conditions": [
+   "Shiga toxin\u2013associated hemolytic uremic syndrome",
+   "Shiga toxin\u2013producing Escherichia coli infection",
+   "Acute kidney injury",
+   "Thrombotic microangiopathy",
+   "Microangiopathic hemolytic anemia",
+   "Thrombocytopenia",
+   "Acute infectious gastroenteritis",
+   "Shiga toxin\u2013producing E. coli diarrhea",
+   "Pediatric hemolytic uremic syndrome"
+  ]
+ },
+ "trec-202133": {
+  "summary": "A healthy 42-year-old woman is seeking her first seasonal influenza vaccination this year and works in a rehabilitation center. She has irregular menstrual cycles but no underlying medical conditions, medications, or known allergies.",
+  "conditions": [
+   "Seasonal influenza",
+   "Influenza vaccination",
+   "Healthy volunteers",
+   "Adult immunization",
+   "Healthcare personnel"
+  ]
+ },
+ "trec-202134": {
+  "summary": "A 47-year-old menopausal woman has had three weeks of persistent depressed mood, loss of interest, reduced appetite with 5 kg weight loss, low energy, and worthlessness (HAM-D score 20), consistent with a moderate depressive episode. Her symptoms are occurring amid significant caregiver stress related to her husband\u2019s colon cancer; she also reports recent digestive symptoms.",
+  "conditions": [
+   "Major depressive disorder",
+   "Moderate depressive episode",
+   "Depressed mood",
+   "Anhedonia",
+   "Unintentional weight loss",
+   "Appetite loss",
+   "Fatigue",
+   "Feelings of worthlessness",
+   "Adjustment disorder with depressed mood",
+   "Caregiver stress",
+   "Menopause",
+   "Digestive symptoms"
+  ]
+ },
+ "trec-202135": {
+  "summary": "A 15-year-old girl has recurrent, severe pulsating migraine attacks with nausea and photophobia that interfere with daily activities, occurring at least twice weekly. Attacks appear more frequent around menstruation; no aura or abnormal examination is reported.",
+  "conditions": [
+   "Migraine without aura",
+   "Menstrually related migraine",
+   "Adolescent migraine",
+   "High-frequency episodic migraine",
+   "Recurrent headache",
+   "Pediatric migraine",
+   "Migraine-associated nausea",
+   "Migraine-associated photophobia"
+  ]
+ },
+ "trec-202136": {
+  "summary": "A 32-year-old woman has class III obesity (BMI 41.54), reported polycystic ovary condition, and sleep apnea. Her lipid profile shows low HDL and borderline-high triglycerides; she is not currently using contraception and may be considering pregnancy.",
+  "conditions": [
+   "Class III obesity",
+   "Polycystic ovary syndrome",
+   "Obstructive sleep apnea",
+   "Dyslipidemia",
+   "Body image disturbance"
+  ]
+ },
+ "trec-202137": {
+  "summary": "A 20-year-old woman has confirmed relapsing-remitting multiple sclerosis (RRMS), with brainstem and cerebral lesions. Her symptoms include one-sided visual loss, facial weakness, dysarthria, numbness, and later lower-extremity weakness with impaired balance.",
+  "conditions": [
+   "Relapsing-remitting multiple sclerosis",
+   "Multiple sclerosis",
+   "Optic neuritis",
+   "Brainstem demyelinating lesion",
+   "Lower-extremity weakness",
+   "Gait impairment",
+   "Balance impairment",
+   "Sensory disturbance",
+   "Dysarthria",
+   "Facial weakness"
+  ]
+ },
+ "trec-202138": {
+  "summary": "A 35-year-old woman has acetylcholine receptor antibody-positive, generalized myasthenia gravis (MGFA class IIa), with diplopia, fatigue, and predominantly upper-limb weakness. Symptoms persist and interfere with work despite pyridostigmine treatment.",
+  "conditions": [
+   "Generalized myasthenia gravis",
+   "Acetylcholine receptor antibody-positive myasthenia gravis",
+   "Symptomatic myasthenia gravis despite pyridostigmine",
+   "Myasthenia gravis with diplopia",
+   "Myasthenia gravis with limb weakness",
+   "Myasthenia gravis with fatigue",
+   "Mild generalized myasthenia gravis (MGFA class IIa)",
+   "Ocular symptoms of myasthenia gravis",
+   "Upper-limb muscle weakness",
+   "Mild anemia"
+  ]
+ },
+ "trec-202139": {
+  "summary": "A 3-day-old term female infant has marked neonatal hyperbilirubinemia with jaundice, predominantly indirect, and may require phototherapy. She is otherwise clinically well and breastfed.",
+  "conditions": [
+   "Neonatal hyperbilirubinemia",
+   "Neonatal jaundice",
+   "Unconjugated hyperbilirubinemia",
+   "Physiologic neonatal jaundice",
+   "Breastfeeding-associated jaundice",
+   "Neonatal phototherapy"
+  ]
+ },
+ "trec-202140": {
+  "summary": "A 60-year-old man has progressive Paget disease of bone with generalized bone pain and craniofacial involvement, including enlarging mandibular swellings and headaches. Findings indicate increased bone turnover, and bisphosphonate therapy is planned.",
+  "conditions": [
+   "Paget disease of bone",
+   "Craniofacial Paget disease",
+   "Mandibular Paget disease",
+   "Polyostotic Paget disease of bone",
+   "Monostotic Paget disease of bone",
+   "Skull Paget disease",
+   "Bone pain",
+   "Jaw lesions",
+   "Headache",
+   "Osteitis deformans"
+  ]
+ },
+ "trec-202141": {
+  "summary": "A 57-year-old man has Parkinson\u2019s disease with tremor, bradykinesia, rigidity, freezing when initiating movement, and progressive micrographia. Symptoms have partially improved with levodopa and trihexyphenidyl; he has no reported cognitive impairment and also has hypertension and hypercholesterolemia.",
+  "conditions": [
+   "Parkinson disease",
+   "Freezing of gait",
+   "Bradykinesia",
+   "Parkinsonian tremor",
+   "Rigidity",
+   "Gait disorder",
+   "Micrographia",
+   "Hypertension",
+   "Hypercholesterolemia"
+  ]
+ },
+ "trec-202142": {
+  "summary": "At 32 weeks and 6 days of pregnancy, this 19-year-old has new-onset hypertension and marked proteinuria, consistent with preeclampsia without documented severe laboratory features. She also reports mild headache, fatigue, and leg edema.",
+  "conditions": [
+   "Preeclampsia",
+   "Pregnancy",
+   "Gestational hypertension",
+   "Proteinuria",
+   "Third-trimester pregnancy",
+   "Maternal hypertension",
+   "Headache in pregnancy",
+   "Peripheral edema in pregnancy",
+   "Young maternal age",
+   "Fatigue"
+  ]
+ },
+ "trec-202143": {
+  "summary": "A 60-year-old woman developed toxin-positive Clostridioides difficile infection after repeated courses of intravenous antibiotics, with profuse diarrhea, abdominal pain and distension, and fever. Hypotension and tachycardia raise concern for fulminant colitis with shock.",
+  "conditions": [
+   "Clostridioides difficile infection",
+   "Fulminant Clostridioides difficile colitis",
+   "Antibiotic-associated colitis",
+   "Severe infectious diarrhea",
+   "Clostridioides difficile-associated diarrhea",
+   "Toxic megacolon",
+   "Septic shock",
+   "Sepsis",
+   "Hypotension",
+   "Dehydration",
+   "Abdominal pain",
+   "Aspiration pneumonia",
+   "Stroke"
+  ]
+ },
+ "trec-202144": {
+  "summary": "A 14-year-old boy has a 45-degree scoliotic curve with back and leg pain that worsens with activity and limits sports and daily activity. He is concerned about shoulder and head-position asymmetry and is being considered for scoliosis surgery.",
+  "conditions": [
+   "Adolescent idiopathic scoliosis",
+   "Progressive scoliosis",
+   "Severe scoliosis",
+   "Spinal deformity",
+   "Back pain",
+   "Lower extremity pain",
+   "Activity-related musculoskeletal pain",
+   "Functional limitation",
+   "Shoulder asymmetry",
+   "Postural imbalance",
+   "Body image concerns",
+   "Pediatric spinal deformity"
+  ]
+ },
+ "trec-202145": {
+  "summary": "A 34-year-old man with sickle cell disease (likely HbSS) presents with a severe acute vaso-occlusive pain episode involving the lower back and thighs, inadequately relieved by oxycodone. He also has chronic anemia and elevated ferritin.",
+  "conditions": [
+   "Sickle cell disease",
+   "Sickle cell anemia (HbSS)",
+   "Acute vaso-occlusive crisis",
+   "Sickle cell pain crisis",
+   "Acute severe pain",
+   "Opioid-refractory pain",
+   "Chronic hemolytic anemia",
+   "Sickle cell-related bone pain",
+   "Sickle cell-related low back pain",
+   "Iron overload"
+  ]
+ },
+ "trec-202146": {
+  "summary": "A previously healthy 30-year-old man has newly diagnosed, culture-confirmed, drug-susceptible pulmonary tuberculosis with a cavitary lung lesion. He has fever, night sweats, cough, reduced appetite, and elevated inflammatory markers, with normal liver and kidney tests.",
+  "conditions": [
+   "Active pulmonary tuberculosis",
+   "Drug-susceptible tuberculosis",
+   "Cavitary pulmonary tuberculosis",
+   "Mycobacterium tuberculosis infection",
+   "Culture-confirmed tuberculosis",
+   "Newly diagnosed tuberculosis",
+   "Tuberculosis with constitutional symptoms"
+  ]
+ },
+ "trec-202147": {
+  "summary": "A 62-year-old man had an acute right-sided ischemic infarct involving the periventricular white matter and posterior basal ganglia, with left hemiplegia, facial droop, dysarthria, and visual and sensory symptoms. He has hypertension, hyperlipidemia, hypothyroidism, and a substantial smoking history; he received intravenous thrombolysis.",
+  "conditions": [
+   "Acute ischemic stroke",
+   "Cerebral infarction",
+   "Lacunar stroke",
+   "Left hemiparesis",
+   "Stroke recovery",
+   "Dysarthria",
+   "Facial weakness",
+   "Visual disturbance",
+   "Sensory impairment",
+   "Hypertension",
+   "Hyperlipidemia",
+   "Tobacco use",
+   "Hypothyroidism"
+  ]
+ },
+ "trec-202148": {
+  "summary": "A 41-year-old man has KOH-confirmed interdigital tinea pedis affecting the space between the third and fourth toes of his right foot, with itching, scaling, maceration, inflammation, soreness, and mild fissuring. He has no known underlying disease or signs of bacterial infection.",
+  "conditions": [
+   "Interdigital tinea pedis",
+   "Tinea pedis",
+   "Dermatophytosis of the foot",
+   "Cutaneous fungal infection"
+  ]
+ },
+ "trec-202149": {
+  "summary": "A 12-year-old girl with 45,X Turner syndrome has short stature, delayed puberty, developmental delay, and obesity. She has received growth hormone for six months and has not started estrogen therapy.",
+  "conditions": [
+   "Turner syndrome",
+   "45,X monosomy X",
+   "Short stature",
+   "Growth failure",
+   "Growth hormone therapy",
+   "Delayed puberty",
+   "Primary ovarian insufficiency",
+   "Hypogonadism",
+   "Estrogen replacement therapy",
+   "Intellectual developmental disorder",
+   "Obesity",
+   "Pediatric growth disorders"
+  ]
+ },
+ "trec-202150": {
+  "summary": "A 5-month-old boy has a right-sided nonpalpable testis, with diagnostic laparoscopy confirming an intra-abdominal undescended testis. The left testis and external genitalia are normal, and growth and development are unremarkable.",
+  "conditions": [
+   "Unilateral cryptorchidism",
+   "Intra-abdominal undescended testis",
+   "Nonpalpable testis"
+  ]
+ },
+ "trec-202151": {
+  "summary": "A 25-year-old woman at 24 weeks\u2019 gestation has acute febrile illness with dysuria, urinary urgency and frequency, vomiting, severe flank pain, and bilateral costovertebral-angle tenderness. Urine findings support acute bacterial pyelonephritis with systemic inflammatory signs; blood culture is negative.",
+  "conditions": [
+   "Acute pyelonephritis in pregnancy",
+   "Second-trimester pregnancy",
+   "Pregnancy-associated urinary tract infection",
+   "Febrile urinary tract infection",
+   "Acute bacterial pyelonephritis",
+   "Gram-negative bacterial infection",
+   "Complicated urinary tract infection",
+   "Bacteriuria in pregnancy",
+   "Sepsis in pregnancy",
+   "Maternal fever",
+   "Flank pain",
+   "Dysuria",
+   "Nausea and vomiting in pregnancy"
+  ]
+ },
+ "trec-202152": {
+  "summary": "A 34-year-old man has acute severe watery diarrhea consistent with cholera after travel and camp exposure in Sudan, with marked dehydration, orthostatic hypotension, and tachycardia. He also has severe hypokalemia and metabolic acidosis.",
+  "conditions": [
+   "Cholera",
+   "Acute infectious diarrhea",
+   "Severe dehydration",
+   "Hypovolemia",
+   "Hypokalemia",
+   "Metabolic acidosis",
+   "Traveler's diarrhea",
+   "Vibrio cholerae infection",
+   "Acute gastroenteritis",
+   "Watery diarrhea",
+   "Orthostatic hypotension",
+   "Electrolyte imbalance"
+  ]
+ },
+ "trec-202153": {
+  "summary": "A 34-year-old woman has nonspecific generalized bone and joint pain with vitamin D deficiency (25-hydroxyvitamin D 14 ng/mL). Calcium, phosphorus, and PTH are normal, and she has no other reported medical problems.",
+  "conditions": [
+   "Vitamin D deficiency",
+   "Musculoskeletal pain",
+   "Bone pain",
+   "Arthralgia",
+   "Generalized pain",
+   "Hypovitaminosis D",
+   "Osteomalacia"
+  ]
+ },
+ "trec-202154": {
+  "summary": "A 57-year-old man has MPO-ANCA\u2013positive granulomatosis with polyangiitis (Wegener\u2019s), presenting with pulmonary infiltrates and necrotizing granulomas. He has received corticosteroids and cyclophosphamide for four months, with BVAS reported above 4 since disease onset.",
+  "conditions": [
+   "Granulomatosis with polyangiitis",
+   "ANCA-associated vasculitis",
+   "Active vasculitis",
+   "MPO-ANCA positivity",
+   "Pulmonary vasculitis",
+   "Pulmonary granulomatous disease",
+   "Necrotizing granulomatous inflammation",
+   "Bilateral pulmonary infiltrates",
+   "Persistent cough",
+   "Elevated erythrocyte sedimentation rate",
+   "Unintentional weight loss",
+   "Cyclophosphamide-treated vasculitis",
+   "Glucocorticoid-treated vasculitis"
+  ]
+ },
+ "trec-202155": {
+  "summary": "A 22-year-old man has confirmed Wilson disease with progressive tremor and other neurologic findings, alongside jaundice and hepatosplenomegaly. He also has behavioral changes, including aggression.",
+  "conditions": [
+   "Wilson disease",
+   "Neurologic Wilson disease",
+   "Hepatic Wilson disease",
+   "Tremor",
+   "Copper metabolism disorder",
+   "Extrapyramidal movement disorder",
+   "Resting tremor",
+   "Action tremor",
+   "Hypotonia",
+   "Behavioral disorder",
+   "Aggression",
+   "Jaundice",
+   "Hepatomegaly",
+   "Splenomegaly",
+   "Chronic liver disease"
+  ]
+ },
+ "trec-202156": {
+  "summary": "A 41-year-old man has persistent active acromegaly after transsphenoidal resection, with markedly elevated IGF-1 and residual pituitary tumor on MRI. He is four months post-surgery and is not taking acromegaly-specific medication.",
+  "conditions": [
+   "Persistent acromegaly",
+   "Acromegaly",
+   "Growth hormone-secreting pituitary adenoma",
+   "Residual pituitary adenoma",
+   "Postoperative acromegaly",
+   "Uncontrolled acromegaly",
+   "Somatotroph adenoma",
+   "Pituitary neuroendocrine tumor"
+  ]
+ },
+ "trec-202157": {
+  "summary": "A 41-year-old woman has acute edematous interstitial pancreatitis due to gallstones, with common bile duct and intrahepatic duct dilation. She also has leukocytosis, elevated inflammatory markers, and hyperglycemia.",
+  "conditions": [
+   "Acute gallstone pancreatitis",
+   "Acute pancreatitis",
+   "Biliary pancreatitis",
+   "Cholelithiasis",
+   "Choledocholithiasis",
+   "Common bile duct obstruction",
+   "Biliary duct dilation",
+   "Obesity",
+   "Hyperglycemia"
+  ]
+ },
+ "trec-202158": {
+  "summary": "A 17-year-old boy has acute perforated appendicitis with pelvic free fluid and phlegmon, presenting with severe right lower quadrant pain, fever, vomiting, and neutrophilic leukocytosis. He is being considered for emergent laparoscopic appendectomy under general anesthesia.",
+  "conditions": [
+   "Perforated appendicitis",
+   "Acute appendicitis",
+   "Complicated appendicitis",
+   "Appendiceal phlegmon",
+   "Peritonitis",
+   "Intra-abdominal infection",
+   "Laparoscopic appendectomy",
+   "Pediatric appendicitis",
+   "Adolescent appendicitis",
+   "Pelvic free fluid",
+   "Right lower quadrant abdominal pain",
+   "Acute abdominal pain",
+   "Nausea and vomiting",
+   "Fever",
+   "Neutrophilic leukocytosis",
+   "Emergency surgery",
+   "General anesthesia"
+  ]
+ },
+ "trec-202159": {
+  "summary": "A 15-year-old boy with asthma has an acute severe exacerbation with shortness of breath, chest tightness, cough, and FEV1 at 60% predicted. Symptoms did not respond to his usual inhaled corticosteroid therapy, and he is being considered for systemic corticosteroids.",
+  "conditions": [
+   "Acute severe asthma exacerbation",
+   "Pediatric asthma",
+   "Poorly controlled asthma",
+   "Severe asthma",
+   "Inadequate response to inhaled corticosteroids",
+   "Acute asthma",
+   "Reduced lung function",
+   "Status asthmaticus"
+  ]
+ },
+ "trec-202160": {
+  "summary": "A 63-year-old man has acute urinary retention with an enlarged prostate (63 mL), consistent with benign prostatic hyperplasia causing bladder-outlet obstruction. He is being considered for urethral catheterization and transurethral resection of the prostate; urine culture is negative and renal function is normal.",
+  "conditions": [
+   "Benign prostatic hyperplasia",
+   "Acute urinary retention",
+   "Bladder outlet obstruction",
+   "Lower urinary tract symptoms",
+   "Prostate enlargement",
+   "Transurethral resection of the prostate"
+  ]
+ },
+ "trec-202161": {
+  "summary": "A 45-year-old postmenopausal woman has a 3 cm left invasive ductal breast carcinoma that is HER2-positive and ER/PR-negative, with five positive axillary nodes and suspected distant metastases on chest X-ray. She is a candidate for tumor resection before chemotherapy.",
+  "conditions": [
+   "HER2-positive metastatic breast cancer",
+   "De novo metastatic breast cancer",
+   "HER2-positive breast cancer",
+   "Hormone receptor-negative breast cancer",
+   "Invasive ductal carcinoma of the breast",
+   "Breast cancer with distant metastases",
+   "Breast cancer with lung metastases",
+   "Node-positive breast cancer",
+   "Axillary lymph node metastases",
+   "Locally advanced breast cancer",
+   "Stage IV breast cancer",
+   "Resectable breast cancer",
+   "Postmenopausal breast cancer"
+  ]
+ },
+ "trec-202162": {
+  "summary": "A 46-year-old man has untreated extreme LDL-C elevation (545 mg/dL), strongly suggestive of familial hypercholesterolemia, and bilateral carotid atherosclerosis with severe left internal carotid artery stenosis and moderate right-sided stenosis. He reports dizziness and frequent headaches, without documented stroke or transient ischemic attack.",
+  "conditions": [
+   "Familial hypercholesterolemia",
+   "Severe carotid artery stenosis",
+   "Severe primary hypercholesterolemia",
+   "Carotid atherosclerosis",
+   "Elevated LDL cholesterol",
+   "Bilateral internal carotid artery stenosis",
+   "Atherosclerotic cardiovascular disease",
+   "Carotid artery plaque",
+   "Homozygous familial hypercholesterolemia",
+   "Heterozygous familial hypercholesterolemia",
+   "Dizziness",
+   "Headache",
+   "Carotid artery disease",
+   "Dyslipidemia",
+   "Premature atherosclerosis",
+   "Family history of coronary artery disease"
+  ]
+ },
+ "trec-202163": {
+  "summary": "A 54-year-old woman with obesity has recurrent postprandial right upper quadrant and epigastric pain, fever, tachycardia, and leukocytosis. Ultrasound shows multiple gallstones, biliary sludge, and common bile duct stones, concerning for symptomatic choledocholithiasis with acute cholecystitis and possible ascending cholangitis.",
+  "conditions": [
+   "Choledocholithiasis",
+   "Acute calculous cholecystitis",
+   "Cholelithiasis",
+   "Acute cholangitis",
+   "Biliary obstruction",
+   "Common bile duct stones",
+   "Biliary colic",
+   "Gallbladder disease",
+   "Biliary sludge",
+   "Obesity",
+   "Hypercholesterolemia"
+  ]
+ },
+ "trec-202164": {
+  "summary": "A 55-year-old man has chronic hepatitis C with documented HCV RNA positivity and recent hepatitis B coinfection. He has chronic inflammatory changes on liver biopsy and is receiving interferon, ribavirin, and direct-acting antiviral therapy; no hepatocellular carcinoma or clinical signs of decompensated liver disease are documented.",
+  "conditions": [
+   "Chronic hepatitis C",
+   "Hepatitis C virus infection",
+   "Hepatitis B virus infection",
+   "Hepatitis B and C coinfection",
+   "Chronic viral hepatitis",
+   "HCV viremia",
+   "Treatment-experienced hepatitis C"
+  ]
+ },
+ "trec-202165": {
+  "summary": "A 25-year-old man with type 1 diabetes has symptomatic cardiomyopathy, with exertional dyspnea and fatigue consistent with NYHA class II symptoms. He is being treated with an ACE inhibitor and a beta blocker; cardiac function and cardiomyopathy subtype are not specified.",
+  "conditions": [
+   "Cardiomyopathy",
+   "Type 1 diabetes mellitus",
+   "Heart failure",
+   "Diabetic cardiomyopathy",
+   "Dilated cardiomyopathy",
+   "NYHA class II heart failure",
+   "Exertional dyspnea",
+   "Insulin-dependent diabetes mellitus"
+  ]
+ },
+ "trec-202166": {
+  "summary": "A 16-year-old girl has Hashimoto thyroiditis with overt hypothyroidism, indicated by markedly elevated TSH and low free T4. She has recent weight gain, fatigue, and abnormal menstrual cycles.",
+  "conditions": [
+   "Hashimoto thyroiditis",
+   "Overt primary hypothyroidism",
+   "Autoimmune thyroiditis",
+   "Adolescent hypothyroidism",
+   "Menstrual irregularity",
+   "Fatigue",
+   "Unintentional weight gain"
+  ]
+ },
+ "trec-202167": {
+  "summary": "A 54-year-old postmenopausal woman has abnormal cervical squamous and/or glandular cytology with high-risk HPV-16 infection, and conization has been offered. She smokes and frequently drinks alcohol; she is otherwise healthy.",
+  "conditions": [
+   "Cervical intraepithelial neoplasia",
+   "Cervical dysplasia",
+   "High-risk human papillomavirus infection",
+   "HPV-16 infection",
+   "Abnormal cervical cytology",
+   "High-grade squamous intraepithelial lesion",
+   "Atypical glandular cells on cervical cytology",
+   "Cervical glandular intraepithelial neoplasia",
+   "Cervical precancer",
+   "Cervical adenocarcinoma in situ",
+   "Postmenopause",
+   "Tobacco use"
+  ]
+ },
+ "trec-202168": {
+  "summary": "A 23-year-old man has atypical hemolytic uremic syndrome with microangiopathic hemolytic anemia, thrombocytopenia, and severe acute kidney injury requiring hemodialysis. His presentation also includes severe hypertension, sepsis, and respiratory failure; ADAMTS13 activity is above 10%.",
+  "conditions": [
+   "Atypical hemolytic uremic syndrome",
+   "Complement-mediated thrombotic microangiopathy",
+   "Acute kidney injury",
+   "Thrombotic microangiopathy",
+   "Hemolytic uremic syndrome",
+   "Microangiopathic hemolytic anemia",
+   "Thrombocytopenia",
+   "End-stage renal disease requiring dialysis",
+   "Renal failure",
+   "Complement dysregulation",
+   "Low C3 complement",
+   "Sepsis",
+   "Septicemia",
+   "Severe hypertension",
+   "Respiratory failure"
+  ]
+ },
+ "trec-202169": {
+  "summary": "A healthy 67-year-old woman is seeking her first influenza vaccination of the season. Her only reported chronic condition is hypertension, treated with antihypertensive medication.",
+  "conditions": [
+   "Influenza vaccination",
+   "Influenza prevention",
+   "Hypertension",
+   "Healthy older adults"
+  ]
+ },
+ "trec-202170": {
+  "summary": "A 46-year-old woman has persistent major depressive symptoms, including low mood, anhedonia, fatigue, and worthlessness, despite six months of antidepressant treatment (HAM-D 20). She also reports recent digestive symptoms and reduced activity, in the context of menopause and significant caregiver stress.",
+  "conditions": [
+   "Treatment-resistant depression",
+   "Major depressive disorder",
+   "Persistent depressive symptoms",
+   "Moderate depression",
+   "Anhedonia",
+   "Fatigue",
+   "Depressed mood",
+   "Feelings of worthlessness",
+   "Digestive symptoms",
+   "Menopause",
+   "Caregiver stress"
+  ]
+ },
+ "trec-202171": {
+  "summary": "A 34-year-old woman has class III obesity (BMI 41.5) despite prior unsuccessful anti-obesity medications and is considering laparoscopic gastric bypass. She reports sleep apnea, polycystic ovary concerns, difficulty with mobility and exercise, and has low HDL cholesterol; she is not using contraception and has no prior pregnancies.",
+  "conditions": [
+   "Class III obesity",
+   "Bariatric surgery",
+   "Obstructive sleep apnea",
+   "Polycystic ovary syndrome",
+   "Infertility",
+   "Obesity-related mobility impairment",
+   "Physical deconditioning",
+   "Dyslipidemia",
+   "Low HDL cholesterol",
+   "Tachycardia"
+  ]
+ },
+ "trec-202172": {
+  "summary": "A 16-year-old girl has recently diagnosed, acetylcholine-receptor-antibody-positive generalized myasthenia gravis (MGFA class IIa), with diplopia and upper-extremity weakness confirmed by positive single-fiber electromyography. She has persistent symptoms despite acetylcholinesterase-inhibitor and immunosuppressive treatment.",
+  "conditions": [
+   "Juvenile myasthenia gravis",
+   "Generalized myasthenia gravis",
+   "Acetylcholine receptor antibody-positive myasthenia gravis",
+   "Myasthenia gravis with persistent symptoms despite treatment",
+   "Ocular myasthenia gravis with diplopia",
+   "Myasthenia gravis with limb weakness",
+   "Pediatric autoimmune myasthenia gravis"
+  ]
+ },
+ "trec-202173": {
+  "summary": "A 3-day-old late-preterm female infant (born at 34 weeks) has marked neonatal hyperbilirubinemia with jaundice, predominantly unconjugated, and may require phototherapy. She is otherwise clinically stable, with normal liver and spleen examination and no reported blood-count abnormality.",
+  "conditions": [
+   "Neonatal hyperbilirubinemia",
+   "Neonatal jaundice",
+   "Unconjugated hyperbilirubinemia",
+   "Hyperbilirubinemia of prematurity",
+   "Preterm birth",
+   "Late preterm infant",
+   "Neonatal phototherapy"
+  ]
+ },
+ "trec-202174": {
+  "summary": "A 53-year-old man has progressive Paget disease of bone with generalized bone pain, headaches, and enlarging bilateral jaw lesions causing difficulty chewing. He has elevated bone-turnover markers and a family history of Paget disease in his sister; bisphosphonate therapy is planned.",
+  "conditions": [
+   "Paget disease of bone",
+   "Familial Paget disease of bone",
+   "Craniofacial Paget disease",
+   "Polyostotic Paget disease",
+   "Mandibular Paget disease",
+   "Maxillary Paget disease",
+   "Bone pain",
+   "Skull involvement",
+   "Jaw lesions",
+   "Elevated alkaline phosphatase",
+   "Increased bone turnover",
+   "Headache",
+   "Difficulty chewing",
+   "Bisphosphonate therapy"
+  ]
+ },
+ "trec-202175": {
+  "summary": "A 55-year-old man has recently diagnosed mild Parkinson\u2019s disease (Hoehn\u2013Yahr stage I), with tremor, bradykinesia, freezing of gait, and micrographia. He has no dementia and has a history of hypertension and hypercholesterolemia.",
+  "conditions": [
+   "Parkinson disease",
+   "Early-stage Parkinson disease",
+   "Parkinsonian tremor",
+   "Bradykinesia",
+   "Freezing of gait",
+   "Micrographia",
+   "Hypertension",
+   "Hypercholesterolemia"
+  ]
+ }
+}
