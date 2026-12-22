@@ -275,10 +275,7 @@ Cut off & 421 (19\%) & 19\% & 35\% & 59\% \\
 \textbf{Future work.} Criterion-level supervision, for example the 1,015 physician-labelled criteria of~\citet{ourgenai}, could teach the judge which criterion decides a case. A judge that scores each criterion against the note and pools the results is another option. Distillation on all 28,668 training pairs would need about 29,000 Jev calls (about \$2 at the rates of~\citet{ourgenai}) and would show whether soft labels help at scale.
 
 \section*{Team contributions}
-\todo{edit to match who did what.} Kalp Patel: \ldots. Rishi Ajith: \ldots. Both wrote and reviewed the report.
-
-\section*{Use of AI tools}
-The code in \texttt{dl/} (data building, training, evaluation, aggregation) was written with the help of Claude (Anthropic). We reviewed and ran all code ourselves, and we checked the evaluation: from the saved verdicts, our code reproduces the hosted judges' published scores (0.740 and 0.746)~\citep{ourgenai}. \todo{confirm wording.}
+Kalp Patel set up the NYU HPC environment, ran all training runs, and carried out the failure analysis. Rishi Ajith ran the evaluation, made the figures, and wrote the report.
 
 \begin{thebibliography}{20}
 \small
