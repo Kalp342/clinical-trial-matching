@@ -1,0 +1,248 @@
+{
+ "groups": {
+  "Fine-tuned cross-encoder (full)": [
+   "sweep_full_lr2e-5",
+   "full_s1",
+   "full_s2"
+  ],
+  "Fine-tuned cross-encoder (LoRA)": [
+   "sweep_lora_lr1e-4",
+   "lora_s1",
+   "lora_s2"
+  ],
+  "full, 10 patients": [
+   "n10_s0",
+   "n10_s1",
+   "n10_s2"
+  ],
+  "full, 25 patients": [
+   "n25_s0",
+   "n25_s1",
+   "n25_s2"
+  ],
+  "full, 40 patients": [
+   "n40_s0",
+   "n40_s1",
+   "n40_s2"
+  ],
+  "full, 60 patients": [
+   "sweep_full_lr2e-5",
+   "full_s1",
+   "full_s2"
+  ],
+  "Jev-pairs, TREC labels": [
+   "jevpairs_trec_s0",
+   "jevpairs_trec_s1",
+   "jevpairs_trec_s2"
+  ],
+  "Jev-pairs, Jev probabilities": [
+   "jevpairs_jev_s0",
+   "jevpairs_jev_s1",
+   "jevpairs_jev_s2"
+  ],
+  "Zero-shot MedCPT cross-encoder": [
+   "zeroshot"
+  ],
+  "Criteria first (full)": [
+   "critfirst_s0",
+   "critfirst_s1",
+   "critfirst_s2"
+  ]
+ },
+ "systems": {
+  "Zero-shot MedCPT cross-encoder": {
+   "s": [
+    0.6530576762085145,
+    0.0,
+    1
+   ],
+   "p": [
+    0.5239999999999999,
+    0.0,
+    1
+   ],
+   "o": [
+    0.720618691627524,
+    0.0,
+    1
+   ],
+   "f1": [
+    NaN,
+    0.0,
+    0
+   ],
+   "min": [
+    0.0,
+    0.0,
+    1
+   ],
+   "inf": [
+    0.030263576968360094,
+    0.0,
+    1
+   ]
+  },
+  "Fine-tuned cross-encoder (full)": {
+   "s": [
+    0.6659879370470115,
+    0.007335320948290684,
+    3
+   ],
+   "p": [
+    0.5579999999999999,
+    0.007483314773547771,
+    3
+   ],
+   "o": [
+    0.791162997935951,
+    0.004106338149782761,
+    3
+   ],
+   "f1": [
+    0.5264666932304464,
+    0.01906459152268933,
+    3
+   ],
+   "min": [
+    5.112222507264879,
+    0.002019518748133896,
+    3
+   ],
+   "inf": [
+    0.030215370061927604,
+    4.644297602747185e-05,
+    3
+   ]
+  },
+  "Fine-tuned cross-encoder (LoRA)": {
+   "s": [
+    0.6508294646546894,
+    0.0009517741084409558,
+    3
+   ],
+   "p": [
+    0.5339999999999999,
+    0.009092121131323863,
+    3
+   ],
+   "o": [
+    0.7658573810026361,
+    0.01329458990017347,
+    3
+   ],
+   "f1": [
+    0.4790734464288721,
+    0.017336139706061984,
+    3
+   ],
+   "min": [
+    4.517216969860924,
+    0.007703884455963095,
+    3
+   ],
+   "inf": [
+    0.03371432830727166,
+    8.42994560840467e-05,
+    3
+   ]
+  }
+ },
+ "paired": {
+  "Zero-shot MedCPT cross-encoder": {
+   "vs_jev": [
+    -0.0866205237466159,
+    -0.13573163282249395,
+    -0.038927604923157014
+   ],
+   "vs_luna": [
+    -0.0925094840082367,
+    -0.13952405010207364,
+    -0.04515724928359356
+   ]
+  },
+  "Fine-tuned cross-encoder (full)": {
+   "vs_jev": [
+    -0.073690262908119,
+    -0.10536906173012758,
+    -0.04478203863917529
+   ],
+   "vs_luna": [
+    -0.07957922316973982,
+    -0.11575382238166691,
+    -0.0447772872031801
+   ]
+  },
+  "Fine-tuned cross-encoder (LoRA)": {
+   "vs_jev": [
+    -0.08884873530044114,
+    -0.12408672020966678,
+    -0.05378311398695197
+   ],
+   "vs_luna": [
+    -0.09473769556206195,
+    -0.13114929734736833,
+    -0.05710747531882098
+   ]
+  }
+ },
+ "reference": {
+  "Jev trial judge (hosted)": {
+   "accuracy": 0.636773321315908,
+   "macro_f1": 0.6385996456565259,
+   "confusion_true_by_pred": [
+    [
+     464,
+     197,
+     57
+    ],
+    [
+     115,
+     444,
+     68
+    ],
+    [
+     80,
+     289,
+     505
+    ]
+   ],
+   "oracle_accept_rate_by_true_label": {
+    "eligible": 0.524,
+    "excluded": 0.09168443496801706,
+    "not relevant": 0.026
+   },
+   "missing_pairs": 0,
+   "search_ndcg": 0.7396781999551305,
+   "oracle_ndcg": 0.8583546615962986
+  },
+  "Luna trial judge (hosted)": {
+   "accuracy": 0.587201442091032,
+   "macro_f1": 0.5895300996800846,
+   "confusion_true_by_pred": [
+    [
+     490,
+     192,
+     36
+    ],
+    [
+     132,
+     460,
+     35
+    ],
+    [
+     82,
+     439,
+     353
+    ]
+   ],
+   "oracle_accept_rate_by_true_label": {
+    "eligible": 0.388,
+    "excluded": 0.04477611940298507,
+    "not relevant": 0.02
+   },
+   "missing_pairs": 0,
+   "search_ndcg": 0.7455671602167512,
+   "oracle_ndcg": 0.8576747683567584
+  }
+ }
+}

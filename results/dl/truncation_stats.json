@@ -1,0 +1,14 @@
+{
+ "original": {
+  "median_full_tokens": 438.0,
+  "share_over_limit": 0.3671268334771355,
+  "share_inclusion_heading_kept": 0.9383088869715271,
+  "share_exclusion_heading_kept": 0.8106125970664366
+ },
+ "criteria_first": {
+  "median_full_tokens": 398.0,
+  "share_over_limit": 0.19801553062985333,
+  "share_inclusion_heading_kept": 1.0,
+  "share_exclusion_heading_kept": 1.0
+ }
+}
