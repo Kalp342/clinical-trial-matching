@@ -1,0 +1,408 @@
+\documentclass{article}
+\usepackage{neurips_like}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{booktabs,graphicx,microtype,amsmath,url,xcolor}
+\usepackage[colorlinks=true,linkcolor=black,citecolor=black,urlcolor=blue]{hyperref}
+\setlength{\tabcolsep}{4.5pt}
+\newcommand{\todo}[1]{\textcolor{red}{\textbf{[TODO: #1]}}}
+
+\title{Can a Small Trained Judge Replace a Hosted Model?\\Fine-Tuning a Cross-Encoder for Clinical Trial Matching}
+\author{Kalp Patel \\ New York University \\ \texttt{kpp10037@nyu.edu} \And Rishi Ajith \\ New York University \\ \texttt{ra4344@nyu.edu}}
+
+\begin{document}
+\maketitle
+
+\begin{center}
+\small Code, saved results and instructions: \url{https://github.com/Kalp342/clinical-trial-matching}
+\end{center}
+
+\begin{abstract}
+A clinical trial matching system ranks trials for a patient in two steps: a search that finds candidate trials, and a judge that reads each candidate's eligibility text. In our earlier work, the judge was a hosted model reached through an API: an LLM (GPT-6 Luna) or a decision model (Jev). Here we ask whether a small model that we train ourselves can do the judge's job. We fine-tune a 110M-parameter biomedical cross-encoder (MedCPT) to give a three-way verdict, eligible, excluded or not relevant, on TREC Clinical Trials 2021, and test it on 50 held-out TREC 2022 patients. We then run three controlled studies: full fine-tuning against LoRA, the amount of training data, and training on the hosted model's probabilities instead of the human labels. Full fine-tuning lifts nDCG@10 from 0.598 (search only) to 0.666 $\pm$ 0.007 over three seeds, but stays 0.074 below the hosted Jev judge (95\% interval $-0.105$ to $-0.045$). Across a LoRA sweep from 0.14\% to 2.5\% trainable weights, training fit and macro-F1 rise with capacity up to the level of full fine-tuning, while ranking stays between 0.650 and 0.663. Ranking quality rises from 10 to 40 training patients and then stops improving. Training on Jev's probabilities changes nothing measurable. The main failure is that the trained judge cannot tell eligible from excluded trials. We tested whether the 512-token input limit causes this. It does not: the judge makes these errors as often when the exclusion criteria are fully in view as when they are cut off.
+\end{abstract}
+
+\section{Introduction}
+
+Many clinical trials struggle to find enough eligible patients. A coordinator who screens one patient must read the eligibility criteria of dozens of trials. Automatic matching systems help by ranking trials for a patient. TrialGPT~\citep{trialgpt} showed that an LLM can read the criteria and rank trials well. But the LLM calls are slow, paid per token and sent to an outside service. That is a problem for a hospital, which may not be allowed to send patient notes outside.
+
+In earlier work~\citep{ourgenai} we built such a system: a search step (BM25 and MedCPT~\citep{medcpt} with an LLM-written list of the patient's conditions) and a judge step. The judge read the patient note and the full trial once and gave one verdict. Two hosted judges did about equally well on 50 held-out patients: GPT-6 Luna (nDCG@10 0.746) and Jev, a hosted decision model (0.740). Both are black boxes. Their versions can change, and Jev's training data may include TREC. That report ended by asking for a judge that can run inside a hospital.
+
+This project asks the deep learning version of that question: \textbf{can a small cross-encoder, fine-tuned on a few thousand labelled patient--trial pairs, replace the hosted judge?} We keep the search step and the evaluation of that work fixed, so that only the judge changes. We study four things:
+\begin{enumerate}
+\setlength{\itemsep}{1pt}
+\item \textbf{Baseline and main comparison.} A fine-tuned MedCPT cross-encoder against search alone, the same model without training, and the two hosted judges.
+\item \textbf{Full fine-tuning against LoRA}~\citep{lora}: how many trainable weights does the task need, and what does that cost?
+\item \textbf{Amount of training data}: 10, 25, 40 and 60 training patients.
+\item \textbf{Distillation}~\citep{hinton}: does training on Jev's probabilities beat training on the TREC labels, for the same pairs?
+\end{enumerate}
+
+\textbf{Summary of findings.} Fine-tuning helps: the trained judge beats search alone by 0.068 nDCG@10 (95\% interval +0.022 to +0.114) and ranks 20 trials in 0.03 seconds on one GPU. It does not reach the hosted judges, which stay about 0.07--0.08 ahead. LoRA under-fits at small ranks. Training loss and macro-F1 improve steadily with the number of trainable parameters, and rank-16 adapters on every layer (2.5\% of the weights) match full fine-tuning's macro-F1, but every LoRA variant ranks within 0.016 of full fine-tuning. More data helps up to about 40 patients. Soft labels from Jev give no measurable gain. Our failure analysis shows that the trained judge often confuses eligible and excluded trials. We expected the 512-token input limit to explain this, since truncation removes the end of the trial text first. Two tests rejected that explanation: the errors are as frequent when the exclusion criteria are in view, and moving the criteria to the front does not fix them.
+
+\section{Related work}
+
+\textbf{Clinical trial matching.} The TREC Clinical Trials tracks of 2021 and 2022~\citep{trec2021,trec2022} provide synthetic patient notes, about 26,000 trials per year, and graded labels (eligible, excluded, not relevant). Strong systems re-rank search results with neural models. \citet{pradeep} used query generation and a fine-tuned monoT5 re-ranker with templates that put the trial fields in a fixed order. TrialGPT~\citep{trialgpt} used an LLM to label every criterion and combine the labels. Our earlier work~\citep{ourgenai} found that one verdict per trial ranks better than one per criterion, and that a decision model (Jev~\citep{jevdocs}) matches the LLM at a fifth of the cost. TrialJev~\citep{trialjev} recently proposed an open-weight model for the same single-pass scoring.
+
+\textbf{Cross-encoders for re-ranking.} A cross-encoder reads the query and the document together through one transformer and outputs a relevance score. \citet{nogueira} showed that a fine-tuned BERT~\citep{bert} cross-encoder greatly improves passage ranking. MedCPT~\citep{medcpt} trained a PubMedBERT~\citep{pubmedbert} retriever and cross-encoder on query--article pairs from PubMed search logs. We start from that cross-encoder.
+
+\textbf{Parameter-efficient fine-tuning.} LoRA~\citep{lora} freezes the pretrained weights and trains a low-rank update for selected weight matrices. It often matches full fine-tuning on classification. \citet{biderman} found that on harder target domains LoRA learns less than full fine-tuning.
+
+\textbf{Knowledge distillation.} \citet{hinton} trained a small student on a large teacher's output probabilities. Our teacher is the hosted Jev judge.
+
+\section{Method}
+
+\subsection{Task, data and splits}
+
+Each example is a patient note and a trial. TREC assessors labelled pooled patient--trial pairs with a grade: eligible (2), excluded (1) or not relevant (0). Ranking quality is nDCG@10 with these grades as gains~\citep{ndcg}. Unlabelled trials count as not relevant.
+
+We split by patient so that no patient appears in two sets (Table~\ref{tab:splits}). Training uses every labelled pair of 60 TREC 2021 patients. Validation uses 15 further TREC 2021 patients. The test set is the 50 TREC 2022 patients of~\citet{ourgenai}, which were never used for any design choice. The 60 training patients are shuffled once (seed 0). The first $k$ of them form the nested $k$-patient subsets of the data-size study.
+
+\begin{table}[h]
+\centering\small
+\caption{Patient-level splits. Search pool = top 20 trials from our search step. Labelled pool = up to 30 trials with TREC labels, 10 of each grade where available, so that a judge's errors can be measured without search errors.}
+\label{tab:splits}
+\begin{tabular}{lrrp{6.2cm}}
+\toprule
+Split & Patients & Pairs & Content \\
+\midrule
+Train & 60 (TREC 2021) & 28,668 & every labelled pair: 68\% not relevant, 17\% excluded, 15\% eligible \\
+Validation & 15 (TREC 2021) & 702 & search pool and labelled pool \\
+Test (test50) & 50 (TREC 2022) & 2,318 & search pool and labelled pool, as in \citet{ourgenai} \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{Model}
+
+The judge is the MedCPT cross-encoder (PubMedBERT-base, 12 layers, 109.5M parameters). Its input is \texttt{[CLS] note [SEP] trial [SEP]}, where the trial text is the title, target conditions, summary, inclusion criteria and exclusion criteria, in that order, exactly as the hosted judges saw it. Inputs longer than 512 tokens are cut from the longer of the two texts. We replace the original one-output relevance head with a new linear layer over the pooled \texttt{[CLS]} vector that gives three logits.
+
+The judge ranks the search pool by the expected TREC gain
+\begin{equation*}
+s(\text{note},\text{trial}) = 2\,P(\text{eligible}) + P(\text{excluded}),
+\end{equation*}
+the score used for Jev in~\citet{ourgenai}, so a ranking of trials follows directly from the class probabilities. Ties keep the search order.
+
+\textbf{Training.} We minimise class-weighted cross-entropy, with weights inversely proportional to class frequency (68\% of training pairs are not relevant). We use AdamW~\citep{adamw} (weight decay 0.01), batch size 16, 2 epochs (3,584 steps on all data), linear warm-up over 10\% of steps then linear decay, gradient clipping at 1.0 and bf16 mixed precision. We evaluate on validation every 200 steps and keep the checkpoint with the best validation nDCG@10. The test set is scored once with that checkpoint.
+
+\textbf{LoRA.} We freeze the encoder and add rank-16 adapters ($\alpha = 32$, dropout 0.1) to the query and value projections of every attention layer. The new head is trained in full. This gives 592K trainable parameters, 0.54\% of the model. For the capacity study we also train rank 4 and rank 64 on the same projections, and rank 16 on every linear layer of the encoder (2.68M parameters).
+
+\textbf{Distillation.} For the 3,322 training pairs with a saved Jev verdict from~\citet{ourgenai}, we train once with the TREC label as a one-hot target and once with Jev's three probabilities as a soft target, using the same loss.
+
+\subsection{Baselines and evaluation}
+
+We compare against four reference systems on the same 50 test patients and pools: (i)~search alone, (ii)~the MedCPT cross-encoder without fine-tuning (zero-shot, ranked by its relevance logit), and the two hosted judges of~\citet{ourgenai}, (iii)~Jev and (iv)~GPT-6 Luna, rescored by our own evaluation code from their saved verdicts. Our code reproduces their published test nDCG@10 of 0.740 and 0.746.
+
+Every trained setting is run with three seeds (0, 1, 2). We report the mean and standard deviation over seeds. To compare two systems we average each patient's nDCG@10 over seeds and take a paired bootstrap over the 50 patients (10,000 resamples). Learning rates were chosen on validation only: $\{1, 2, 5\}\times10^{-5}$ for full fine-tuning and $\{1, 3, 10\}\times10^{-4}$ for LoRA.
+
+\textbf{Fair comparison.} Full fine-tuning and LoRA see the same data, steps, batch size and schedule, and each gets the same three-value learning-rate search. The LoRA capacity runs reuse the rate chosen for rank 16; with $\alpha = 2r$ the scale of the update stays the same across ranks. In the data-size study, smaller subsets also get fewer steps, because the number of epochs is fixed. The two distillation runs use identical pairs and differ only in the target. All runs used one NVIDIA A100 40\,GB on NYU HPC. A full fine-tuning run takes 5.1 minutes, and the whole study (39 runs) took about 2.5 GPU-hours.
+
+\section{Results}
+
+\subsection{Main comparison}
+
+\begin{table}[t]
+\centering
+\caption{Test50 (50 held-out TREC 2022 patients). Mean $\pm$ s.d.\ over three seeds. Labelled pool = trials with known labels only, so it measures the judge without search errors. Judge time = time to score one patient's 20 search-pool trials.}
+\label{tab:main}
+\footnotesize\setlength{\tabcolsep}{3.5pt}
+\begin{tabular}{lrccccr}
+\toprule
+System & Trained & nDCG@10 & P@10 & nDCG@10 & Macro-F1 & Judge \\
+ & params & search pool & search pool & labelled pool & & time \\
+\midrule
+Search only & -- & 0.598 & 0.484 & -- & -- & -- \\
+Cross-encoder, zero-shot & 0 & 0.653 & 0.524 & 0.721 & -- & 0.03\,s \\
+Fine-tuned, LoRA ($r{=}16$) & 0.59M & 0.651\,$\pm$\,0.001 & 0.534\,$\pm$\,0.009 & 0.766\,$\pm$\,0.013 & 0.479\,$\pm$\,0.017 & 0.03\,s \\
+Fine-tuned, full & 109.5M & \textbf{0.666}\,$\pm$\,0.007 & 0.558\,$\pm$\,0.007 & 0.791\,$\pm$\,0.004 & 0.526\,$\pm$\,0.019 & 0.03\,s \\
+\midrule
+Jev (hosted API) & -- & 0.740 & 0.654 & 0.858 & 0.639 & 2\,s \\
+GPT-6 Luna (hosted API) & -- & 0.746 & 0.660 & 0.858 & 0.590 & 48\,s \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=0.86\linewidth]{figures/fig_main_comparison.png}
+\caption{Test50 nDCG@10 on the search pool. Error bars: s.d.\ over three seeds.}
+\label{fig:main}
+\end{figure}
+
+Table~\ref{tab:main} and Figure~\ref{fig:main} give the main result. Without any training, the MedCPT cross-encoder already improves on search, from 0.598 to 0.653. Full fine-tuning adds a little more (0.666), and it gains most on the labelled pool (0.721 to 0.791), where the judge must separate eligible from excluded trials. The hosted judges remain clearly ahead. Appendix Table~\ref{tab:paired} gives the paired differences. The fine-tuned judge beats search with a 95\% interval that excludes zero. It is 0.074 below Jev and 0.080 below Luna, also with intervals that exclude zero, and it ranks better than Jev for only 10 of the 50 patients (worse for 38). In return it runs locally, about 60 times faster than Jev, at no per-call cost.
+
+
+\subsection{Controlled study 1: full fine-tuning against LoRA, and how many parameters to train}
+
+\begin{figure}[t]
+\centering
+\includegraphics[width=\linewidth]{figures/fig_learning_curves.png}
+\caption{(a, b) Learning curves of full fine-tuning and rank-16 LoRA, three seeds each, at the learning rates chosen on validation ($2\times10^{-5}$ and $10^{-4}$). Training loss is a running mean over 200 steps. (c) Trainable parameters against test nDCG@10 and macro-F1 for LoRA ranks 4, 16 and 64 on query and value, and full fine-tuning; open diamonds: rank 16 on all linear layers.}
+\label{fig:curves}
+\end{figure}
+
+
+Figure~\ref{fig:curves}(a, b) shows the difference at rank 16. With full fine-tuning, training loss falls from 0.98 to 0.54 over two epochs and validation nDCG@10 rises to about 0.66 by the end of the first epoch, then stays level. With LoRA, training loss levels off at 0.65--0.68, and for two of the three seeds validation nDCG@10 stays between 0.55 and 0.63. Rank-16 LoRA under-fits: it cannot even fit the training set as well.
+
+\begin{table}[t]
+\centering\footnotesize\setlength{\tabcolsep}{3.5pt}
+\caption{Capacity study on test50 (three seeds). Train loss: running mean over the last 200 steps.}
+\label{tab:lora}
+\begin{tabular}{lrrcccc}
+\toprule
+& Trainable & Min & Train & \multicolumn{2}{c}{nDCG@10} & \\
+\cmidrule(lr){5-6}
+Variant & params & /run & loss & Test (search) & Labelled & Macro-F1 \\
+\midrule
+LoRA $r{=}4$ (q, v) & 150K (0.14\%) & 4.5 & 0.71 & 0.650\,$\pm$\,0.006 & 0.752\,$\pm$\,0.008 & 0.440\,$\pm$\,0.008 \\
+LoRA $r{=}16$ (q, v) & 592K (0.54\%) & 4.5 & 0.67 & 0.651\,$\pm$\,0.001 & 0.766\,$\pm$\,0.013 & 0.479\,$\pm$\,0.017 \\
+LoRA $r{=}64$ (q, v) & 2.36M (2.2\%) & 4.5 & 0.63 & 0.663\,$\pm$\,0.008 & 0.771\,$\pm$\,0.006 & 0.511\,$\pm$\,0.018 \\
+LoRA $r{=}16$ (all) & 2.68M (2.4\%) & 6.7 & 0.60 & 0.650\,$\pm$\,0.009 & 0.782\,$\pm$\,0.010 & 0.525\,$\pm$\,0.023 \\
+Full fine-tuning & 109.5M (100\%) & 5.1 & 0.54 & 0.666\,$\pm$\,0.007 & 0.791\,$\pm$\,0.004 & 0.526\,$\pm$\,0.019 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+To find out whether this is a capacity limit, we varied the rank and the adapted layers (Table~\ref{tab:lora}, Figure~\ref{fig:curves}c). Training loss falls steadily as trainable parameters grow: 0.71 at rank 4, 0.67 at rank 16, 0.63 at rank 64, 0.60 with all layers adapted and 0.54 for full fine-tuning. Macro-F1 on labelled test pairs rises with it, from 0.440 to 0.525, and LoRA on all layers matches full fine-tuning's 0.526 with 2.4\% of the weights trainable. Ranking quality barely moves: every LoRA variant scores between 0.650 and 0.663 on the test search pool, against 0.666 for full fine-tuning and 0.653 for the untrained model. Rank 64 comes closest on both validation (0.658 against 0.669) and test (0.663). Capacity, then, is what the three-way verdict needs, and the ranking metric, which depends mostly on topical relevance that the pretrained model already has, is not sensitive to it.
+
+The learning-rate search (Appendix~\ref{app:lr}) shows that full fine-tuning is insensitive to the rate in this range (validation 0.658--0.661), while LoRA is sensitive: at $10^{-3}$ one run collapsed to never predicting ``eligible''. Parameter efficiency saved little time. The query/value variants take 4.5 minutes per run against 5.1, because the forward and backward passes through the frozen encoder dominate. LoRA on all layers took 6.7 minutes, longer than full fine-tuning, likely because of the extra adapter computations in every layer. 
+
+\subsection{Controlled study 2: amount of training data}
+
+\begin{figure}[t]
+\centering
+\begin{minipage}{0.44\linewidth}
+\includegraphics[width=\linewidth]{figures/fig_data_size.png}
+\end{minipage}\hfill
+\begin{minipage}{0.54\linewidth}
+\footnotesize\setlength{\tabcolsep}{3pt}
+\begin{tabular}{rrrcc}
+\toprule
+Patients & Pairs & Steps & Validation & Test50 \\
+\midrule
+10 & 4,634 & 580 & 0.611 $\pm$ 0.014 & 0.642 $\pm$ 0.015 \\
+25 & 11,861 & 1,484 & 0.652 $\pm$ 0.016 & 0.661 $\pm$ 0.003 \\
+40 & 18,925 & 2,366 & 0.681 $\pm$ 0.004 & 0.682 $\pm$ 0.007 \\
+60 & 28,668 & 3,584 & 0.669 $\pm$ 0.006 & 0.666 $\pm$ 0.007 \\
+\bottomrule
+\end{tabular}
+\end{minipage}
+\caption{Full fine-tuning on nested subsets of the training patients (two epochs each; mean $\pm$ s.d.\ over three seeds). nDCG@10 on validation and test search pools.}
+\label{fig:size}
+\end{figure}
+
+Figure~\ref{fig:size} shows test nDCG@10 rising from 0.642 with 10 patients to 0.682 with 40. The 60-patient model is lower (0.666) on both validation and test. The gap between 40 and 60 patients is about two seed standard deviations, and it rests on one fixed ordering of patients, so we read the curve as \emph{flat after about 25--40 patients} rather than as a real decline. Section~\ref{sec:fail} shows that the remaining errors are of a kind that more trial-level labels may not fix. Even the best subset stays 0.058 below Jev.
+
+\subsection{Controlled study 3: distillation from the hosted judge}
+
+\begin{table}[h]
+\centering\small
+\caption{Same 3,322 training pairs, different targets (full fine-tuning, three seeds).}
+\label{tab:distill}
+\begin{tabular}{lccc}
+\toprule
+Training target & Test50 nDCG@10 & Labelled pool nDCG@10 & Macro-F1 \\
+\midrule
+TREC labels (one-hot) & 0.653 $\pm$ 0.007 & 0.772 $\pm$ 0.009 & 0.510 $\pm$ 0.012 \\
+Jev probabilities (soft) & 0.658 $\pm$ 0.005 & 0.775 $\pm$ 0.008 & 0.512 $\pm$ 0.014 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Training on Jev's probabilities gives a slightly higher mean on every measure (Table~\ref{tab:distill}), but all differences are within one seed standard deviation. One effect is clearer: validation scores with hard labels varied much more across seeds (0.614 $\pm$ 0.045, one seed at 0.551) than with soft labels (0.624 $\pm$ 0.018). This fits the usual view that soft targets regularise training on small data. With 3,322 pairs, both students stay far below their teacher (0.740), so distillation alone does not close the gap at this data size.
+
+\section{Failure analysis}
+\label{sec:fail}
+
+\begin{table}[t]
+\centering\small
+\caption{Top: confusion of the fine-tuned judge on all labelled test pairs, three seeds pooled, rows sum to 100\%. Bottom: share of labelled-pool trials judged eligible, by true label (the hosted judges' values are from the same rows).}
+\label{tab:fail}
+\begin{tabular}{l ccc}
+\toprule
+True $\backslash$ predicted & Not relevant & Excluded & Eligible \\
+\midrule
+Not relevant & \textbf{75\%} & 14\% & 11\% \\
+Excluded & 36\% & \textbf{36\%} & 27\% \\
+Eligible & 23\% & 26\% & \textbf{51\%} \\
+\bottomrule
+\end{tabular}
+\hspace{1.2em}
+\begin{tabular}{l ccc}
+\toprule
+Judged eligible & Eligible & Excluded & Not rel. \\
+\midrule
+Fine-tuned, full & 44\% & 23\% & 3\% \\
+Fine-tuned, LoRA & 40\% & 27\% & 3\% \\
+Jev & 52\% & 9\% & 3\% \\
+Luna & 39\% & 4\% & 2\% \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\textbf{The judge knows the topic but not the verdict.} Table~\ref{tab:fail} shows where the errors are. The trained judge rarely accepts a trial for the wrong disease (3\% of not-relevant trials, the same as Jev), so it learned topical relevance, which is what MedCPT was pretrained for. It fails at the next step. It accepts 23\% of excluded trials, 2.5 times Jev's rate and 6 times Luna's, and it labels 26\% of eligible trials as excluded. Excluded and eligible trials are about the same disease as the patient, and they differ only in one or two criteria, often an exclusion criterion such as a prior treatment or a lab value.
+
+\textbf{Hypothesis: the input is cut before the exclusion criteria.} The trial text is title, conditions, summary, inclusion criteria and then exclusion criteria, and truncation removes its end first. If the exclusion criteria were missing, eligible and excluded trials would look the same to the model. We tested this in two ways.
+
+\textbf{Test 1: where do the errors happen?} Together with the note, 37\% of test inputs exceed 512 tokens (median 438). The ``Exclusion criteria'' heading survives truncation in 81\% of labelled test pairs and is cut in 19\%. If truncation caused the errors, they would concentrate in the cut group. They do not (Table~\ref{tab:trunc}). When the exclusion criteria are in view, the judge accepts 30\% of excluded trials, against 19\% when they are cut, and its accuracy is slightly lower (54\% against 59\%). The cut group does mislabel more eligible trials as excluded (35\% against 25\%), but the judge errs in both directions in both groups.
+
+\begin{table}[!htb]
+\centering\small
+\caption{Errors of the fine-tuned judge on labelled test pairs, split by whether the exclusion-criteria heading survives the 512-token limit (three seeds pooled).}
+\label{tab:trunc}
+\begin{tabular}{lcccc}
+\toprule
+Exclusion criteria & Pairs & Excluded judged eligible & Eligible judged excluded & Accuracy \\
+\midrule
+In view & 1,798 (81\%) & 30\% & 25\% & 54\% \\
+Cut off & 421 (19\%) & 19\% & 35\% & 59\% \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\textbf{Test 2: put the criteria first.} We reorder the trial text so that both criteria lists come right after the title and conditions, each cut to its first 80 words, with the summary last, and retrain with full fine-tuning (three seeds). Now both headings are always in view, and only 20\% of inputs exceed 512 tokens. Validation nDCG@10 rose (0.680\,$\pm$\,0.009 against 0.669\,$\pm$\,0.006), and the labelled-pool scores improved a little: nDCG@10 0.799\,$\pm$\,0.001 against 0.791\,$\pm$\,0.004, and macro-F1 0.554\,$\pm$\,0.017 against 0.526\,$\pm$\,0.019. But test nDCG@10 on the search pool did not change (0.664\,$\pm$\,0.009 against 0.666\,$\pm$\,0.007), and the judge still accepted 24\% of excluded trials (23\% before). Putting the criteria in view helps the three-way classification slightly, but it does not fix the eligible/excluded confusion.
+
+\textbf{An example.} Patient \texttt{trec-20229} is a 67-year-old woman with choking, dysphagia and an outpouching at the top of the oesophagus on a barium swallow. Trial NCT04296409, a swallowing-handicap questionnaire study, includes anyone ``having swallowing problems'' and excludes anyone ``under the age of 20 years, and above the age of 60 years''. The criteria are four short lines and fit easily in the input. TREC labels the pair excluded. The fine-tuned judge, averaged over three seeds, gives P(eligible)\,=\,0.91: it matched the topic and missed a one-line age limit. Across test50, 161 labelled pairs are confidently wrong in this way (P\,>\,0.6 for the wrong one of eligible and excluded) with the exclusion criteria in view.
+
+\textbf{What the judge is missing.} The judge sees the criteria but does not apply them. Deciding that a patient is excluded means matching one specific criterion, such as a prior treatment, a lab threshold or a negated condition, to one sentence in the note. A trial-level label says nothing about which criterion decided the case, so the model must discover that from 28,668 examples. The hosted judges, which read the whole trial and reason over it, make this distinction much more often (Table~\ref{tab:fail}).
+
+\textbf{Other failure patterns.} For one test patient, none of the 30 trials labelled eligible or excluded reaches the search pool, so every judge scores 0 there: the search step caps what any judge can do. For 10 of the 50 patients, the trained judge ranks better than Jev.
+
+\section{Discussion}
+
+\textbf{What we learned.} (1) A small trained judge is a real improvement on search, and it is fast, free per call and private, but on this data it is not a substitute for the hosted judges. (2) Most of what the cross-encoder brings comes from pretraining: zero-shot MedCPT gives 0.055 of the 0.068 gain, and fine-tuning adds the ability to grade, not to find the topic. (3) Capacity matters for the verdict, not for the ranking. More trainable parameters steadily lowered training loss and raised macro-F1, and LoRA on 2.4\% of the weights matched full fine-tuning on classification, while ranking stayed nearly flat. LoRA saved at most 12\% of training time, and on all layers it was slower, so on a model of this size its benefit is memory and storage rather than speed. This agrees with \citet{biderman} that a new target task needs enough adapter capacity. (4) Neither more data nor more input fixes the main error. The data curve flattens after about 40 patients. The eligible/excluded confusion is as frequent when the exclusion criteria are in view, so our second hypothesis, that truncation causes it, was also rejected. Our initial hypothesis, that the gap to the hosted judges would close with enough labelled data, was not supported.
+
+\textbf{Limitations.} The patient notes are synthetic and short. TREC labels only pooled trials, so unlabelled trials count as not relevant for every system alike. We tried one base model, LoRA ranks up to 64 at one learning rate, one ordering of patients for the subsets, and three seeds per setting. The test set has 50 patients, so differences below about 0.03 are not resolved. Jev's training data may include TREC, which could flatter the hosted reference. The distillation study used only the 3,322 pairs with saved Jev verdicts.
+
+\textbf{Future work.} Criterion-level supervision, for example the 1,015 physician-labelled criteria of~\citet{ourgenai}, could teach the judge which criterion decides a case. A judge that scores each criterion against the note and pools the results is another option. Distillation on all 28,668 training pairs would need about 29,000 Jev calls (about \$2 at the rates of~\citet{ourgenai}) and would show whether soft labels help at scale.
+
+\section*{Team contributions}
+\todo{edit to match who did what.} Kalp Patel: \ldots. Rishi Ajith: \ldots. Both wrote and reviewed the report.
+
+\section*{Use of AI tools}
+The code in \texttt{dl/} (data building, training, evaluation, aggregation) was written with the help of Claude (Anthropic). We reviewed and ran all code ourselves, and we checked the evaluation: from the saved verdicts, our code reproduces the hosted judges' published scores (0.740 and 0.746)~\citep{ourgenai}. \todo{confirm wording.}
+
+\begin{thebibliography}{20}
+\small
+\bibitem[Bhatnagar et~al.(2026)]{ourgenai}
+T.~Bhatnagar, K.~Patel, and R.~Ajith.
+\newblock Reading the fine print: search, reasoning, and cheap judges in clinical trial matching.
+\newblock Unpublished report, New York University, 2026.
+
+\bibitem[Biderman et~al.(2024)]{biderman}
+D.~Biderman, J.~Portes, J.~J.~G. Ortiz, M.~Paul, P.~Greengard, C.~Jennings, D.~King, S.~Havens, V.~Chiley, J.~Frankle, C.~Blakeney, and J.~P. Cunningham.
+\newblock {LoRA} learns less and forgets less.
+\newblock \emph{Transactions on Machine Learning Research}, 2024.
+
+\bibitem[Devlin et~al.(2019)]{bert}
+J.~Devlin, M.-W. Chang, K.~Lee, and K.~Toutanova.
+\newblock {BERT}: pre-training of deep bidirectional transformers for language understanding.
+\newblock In \emph{Proceedings of NAACL-HLT}, pages 4171--4186, 2019.
+
+\bibitem[Gu et~al.(2021)]{pubmedbert}
+Y.~Gu, R.~Tinn, H.~Cheng, M.~Lucas, N.~Usuyama, X.~Liu, T.~Naumann, J.~Gao, and H.~Poon.
+\newblock Domain-specific language model pretraining for biomedical natural language processing.
+\newblock \emph{ACM Transactions on Computing for Healthcare}, 3(1):1--23, 2021.
+
+\bibitem[Hinton et~al.(2015)]{hinton}
+G.~Hinton, O.~Vinyals, and J.~Dean.
+\newblock Distilling the knowledge in a neural network.
+\newblock arXiv:1503.02531, 2015.
+
+\bibitem[Hu et~al.(2022)]{lora}
+E.~J. Hu, Y.~Shen, P.~Wallis, Z.~Allen-Zhu, Y.~Li, S.~Wang, L.~Wang, and W.~Chen.
+\newblock {LoRA}: low-rank adaptation of large language models.
+\newblock In \emph{International Conference on Learning Representations}, 2022.
+
+\bibitem[Ibrahim et~al.(2026)]{trialjev}
+O.~Ibrahim, G.~Hamblin, and B.~Haibe-Kains.
+\newblock {TrialJev}: open-weight single-pass eligibility scoring for patient-trial screening.
+\newblock arXiv, 2026.
+
+\bibitem[J\"arvelin and Kek\"al\"ainen(2002)]{ndcg}
+K.~J\"arvelin and J.~Kek\"al\"ainen.
+\newblock Cumulated gain-based evaluation of {IR} techniques.
+\newblock \emph{ACM Transactions on Information Systems}, 20(4):422--446, 2002.
+
+\bibitem[Jin et~al.(2023)]{medcpt}
+Q.~Jin, W.~Kim, Q.~Chen, D.~C. Comeau, L.~Yeganova, W.~J. Wilbur, and Z.~Lu.
+\newblock {MedCPT}: contrastive pre-trained transformers with large-scale {PubMed} search logs for zero-shot biomedical information retrieval.
+\newblock \emph{Bioinformatics}, 39(11):btad651, 2023.
+
+\bibitem[Jin et~al.(2024)]{trialgpt}
+Q.~Jin, Z.~Wang, C.~S. Floudas, F.~Chen, C.~Gong, D.~Bracken-Clarke, E.~Xue, Y.~Yang, J.~Sun, and Z.~Lu.
+\newblock Matching patients to clinical trials with large language models.
+\newblock \emph{Nature Communications}, 15:9074, 2024.
+
+\bibitem[Loshchilov and Hutter(2019)]{adamw}
+I.~Loshchilov and F.~Hutter.
+\newblock Decoupled weight decay regularization.
+\newblock In \emph{International Conference on Learning Representations}, 2019.
+
+\bibitem[Nogueira and Cho(2019)]{nogueira}
+R.~Nogueira and K.~Cho.
+\newblock Passage re-ranking with {BERT}.
+\newblock arXiv:1901.04085, 2019.
+
+\bibitem[Pradeep et~al.(2022)]{pradeep}
+R.~Pradeep, Y.~Li, Y.~Wang, and J.~Lin.
+\newblock Neural query synthesis and domain-specific ranking templates for multi-stage clinical trial matching.
+\newblock In \emph{Proceedings of SIGIR}, pages 2325--2330, 2022.
+
+\bibitem[Roberts et~al.(2021)]{trec2021}
+K.~Roberts, D.~Demner-Fushman, E.~M. Voorhees, S.~Bedrick, and W.~R. Hersh.
+\newblock Overview of the {TREC} 2021 clinical trials track.
+\newblock In \emph{Proceedings of the Thirtieth Text REtrieval Conference (TREC 2021)}, 2021.
+
+\bibitem[Roberts et~al.(2022)]{trec2022}
+K.~Roberts, D.~Demner-Fushman, E.~M. Voorhees, S.~Bedrick, and W.~R. Hersh.
+\newblock Overview of the {TREC} 2022 clinical trials track.
+\newblock In \emph{Proceedings of the Thirty-First Text REtrieval Conference (TREC 2022)}, 2022.
+
+\bibitem[{TypeSafe AI}(2026)]{jevdocs}
+{TypeSafe AI}.
+\newblock Jev documentation.
+\newblock \url{https://docs.typesafe.ai}, 2026. Accessed November 2026.
+\end{thebibliography}
+
+\clearpage
+\appendix
+\section{Paired differences}
+\begin{table}[h]
+\centering\small
+\caption{Paired differences in test50 nDCG@10 (search pool), seed-averaged per patient, with 95\% bootstrap intervals over patients.}
+\label{tab:paired}
+\begin{tabular}{lc}
+\toprule
+Comparison & Difference [95\% interval] \\
+\midrule
+Full fine-tuning $-$ search only & +0.068 [+0.022, +0.114] \\
+Zero-shot cross-encoder $-$ search only & +0.055 [+0.017, +0.095] \\
+Full fine-tuning $-$ zero-shot & +0.013 [$-$0.026, +0.051] \\
+Full fine-tuning $-$ LoRA & +0.015 [$-$0.008, +0.038] \\
+Full fine-tuning $-$ Jev & $-$0.074 [$-$0.105, $-$0.045] \\
+Full fine-tuning $-$ Luna & $-$0.080 [$-$0.116, $-$0.045] \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\section{Learning-rate search}
+\label{app:lr}
+\begin{table}[h]
+\centering\small
+\caption{Learning-rate search (seed 0, all training data). Choice made on validation nDCG@10; test shown for completeness only.}
+\label{tab:lr}
+\begin{tabular}{llccl}
+\toprule
+Method & Learning rate & Validation & Test & Note \\
+\midrule
+Full & $1\times10^{-5}$ & 0.658 & 0.668 & \\
+Full & $2\times10^{-5}$ & \textbf{0.661} & 0.676 & chosen \\
+Full & $5\times10^{-5}$ & 0.658 & 0.667 & \\
+LoRA & $1\times10^{-4}$ & \textbf{0.657} & 0.652 & chosen; best checkpoint at step 1,000 \\
+LoRA & $3\times10^{-4}$ & 0.646 & 0.663 & \\
+LoRA & $1\times10^{-3}$ & 0.604 & 0.624 & collapsed: never predicts eligible \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+
+\end{document}
