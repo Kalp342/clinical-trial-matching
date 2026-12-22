@@ -1,0 +1,680 @@
+{
+ "trec-20221": {
+  "summary": "A 19-year-old male has absent or markedly delayed puberty, very small testes, and low testosterone with low GnRH, indicating hypogonadotropic hypogonadism. His inability to smell suggests Kallmann syndrome (congenital hypogonadotropic hypogonadism with anosmia).",
+  "conditions": [
+   "Kallmann syndrome",
+   "Congenital hypogonadotropic hypogonadism",
+   "Hypogonadotropic hypogonadism",
+   "Delayed puberty",
+   "Male hypogonadism",
+   "Testosterone deficiency",
+   "Anosmia",
+   "Pubertal delay in males",
+   "Primary gonadotropin-releasing hormone deficiency",
+   "Infertility in males"
+  ]
+ },
+ "trec-20222": {
+  "summary": "A 32-year-old woman with early pregnancy and vaginal spotting has an abnormally rising \u03b2-hCG and no intrauterine gestational sac on ultrasound. This is a pregnancy of unknown location with concern for ectopic pregnancy.",
+  "conditions": [
+   "Pregnancy of unknown location",
+   "Suspected ectopic pregnancy",
+   "First-trimester vaginal bleeding",
+   "Abnormal \u03b2-hCG rise",
+   "Early pregnancy"
+  ]
+ },
+ "trec-20223": {
+  "summary": "A 51-year-old man has HFE-related hereditary hemochromatosis due to homozygous C282Y mutation, with elevated transferrin saturation and ferritin and increased skin pigmentation. He reports fatigue, reduced libido, and sexual dysfunction, potentially related to hypogonadism.",
+  "conditions": [
+   "HFE-related hereditary hemochromatosis",
+   "Iron overload",
+   "C282Y homozygosity",
+   "Hypogonadism",
+   "Reduced libido",
+   "Sexual dysfunction",
+   "Fatigue",
+   "Hyperferritinemia",
+   "Elevated transferrin saturation",
+   "Skin hyperpigmentation"
+  ]
+ },
+ "trec-20224": {
+  "summary": "The patient has symptomatic osteoarthritis of the hands, with firm distal interphalangeal nodules and brief morning stiffness. She also has symptomatic knee osteoarthritis with activity-related pain and stiffness, supported by characteristic X-ray findings.",
+  "conditions": [
+   "Hand osteoarthritis",
+   "Knee osteoarthritis",
+   "Primary osteoarthritis",
+   "Distal interphalangeal joint osteoarthritis",
+   "Generalized osteoarthritis",
+   "Osteoarthritis-related joint pain",
+   "Osteoarthritis-related stiffness",
+   "Hypertension",
+   "Hypercholesterolemia"
+  ]
+ },
+ "trec-20225": {
+  "summary": "A 23-year-old man has recurrent exertional syncope and a harsh systolic murmur, with echocardiographic asymmetric septal hypertrophy, consistent with hypertrophic cardiomyopathy. His father\u2019s sudden death at age 35 raises concern for familial disease and increased risk of sudden cardiac death.",
+  "conditions": [
+   "Hypertrophic cardiomyopathy",
+   "Obstructive hypertrophic cardiomyopathy",
+   "Familial hypertrophic cardiomyopathy",
+   "Left ventricular outflow tract obstruction",
+   "Exertional syncope",
+   "Sudden cardiac death prevention",
+   "Ventricular arrhythmia",
+   "Inherited cardiomyopathy",
+   "Asymmetric septal hypertrophy"
+  ]
+ },
+ "trec-20226": {
+  "summary": "A 61-year-old man has a bloody left pleural effusion with nodular pleural thickening and biopsy findings consistent with epithelioid malignant pleural mesothelioma. He has progressive dyspnea and a heavy smoking history.",
+  "conditions": [
+   "Malignant pleural mesothelioma",
+   "Epithelioid pleural mesothelioma",
+   "Pleural mesothelioma",
+   "Malignant pleural neoplasm",
+   "Pleural malignancy",
+   "Pleural effusion",
+   "Dyspnea",
+   "Tobacco use disorder",
+   "Hypertension",
+   "Hypercholesterolemia",
+   "Peptic ulcer disease"
+  ]
+ },
+ "trec-20227": {
+  "summary": "A 3-year-old girl has genetically confirmed, autosomal dominant FGFR3-related achondroplasia with disproportionate short stature, short limbs, and relative macrocephaly. She is treatment-naive, with normal mental and developmental examinations; her father is also affected.",
+  "conditions": [
+   "Achondroplasia",
+   "Pediatric achondroplasia",
+   "FGFR3-related skeletal dysplasia",
+   "Disproportionate short stature",
+   "Skeletal dysplasia",
+   "Abnormal bone growth",
+   "Limb shortening",
+   "Growth impairment"
+  ]
+ },
+ "trec-20228": {
+  "summary": "A 7-month-old boy has congenital Hirschsprung disease, with biopsy-confirmed absence of ganglion cells in the distal bowel and rectosigmoid narrowing with proximal colonic dilation. He has chronic constipation and now presents with worsening abdominal distension, tenderness, and inability to pass stool.",
+  "conditions": [
+   "Hirschsprung disease",
+   "Congenital aganglionic megacolon",
+   "Rectosigmoid aganglionosis",
+   "Intestinal obstruction",
+   "Chronic constipation",
+   "Colonic dilation",
+   "Megacolon"
+  ]
+ },
+ "trec-20229": {
+  "summary": "A 67-year-old woman has dysphagia, choking, cough, and halitosis with a barium-swallow finding consistent with a Zenker diverticulum (pharyngoesophageal diverticulum). Her other conditions are hypertension, dyslipidemia, and osteoarthritis.",
+  "conditions": [
+   "Zenker diverticulum",
+   "Pharyngoesophageal diverticulum",
+   "Esophageal diverticulum",
+   "Dysphagia",
+   "Oropharyngeal dysphagia",
+   "Aspiration",
+   "Choking",
+   "Cough",
+   "Halitosis",
+   "Hypertension",
+   "Dyslipidemia",
+   "Osteoarthritis"
+  ]
+ },
+ "trec-202210": {
+  "summary": "A 19-year-old left-handed woman has a 4-month history of a painless, transilluminating mass on the dorsal left wrist, most consistent with a ganglion cyst. Her concern is primarily cosmetic; frequent computer use is noted.",
+  "conditions": [
+   "Dorsal wrist ganglion",
+   "Ganglion cyst",
+   "Wrist mass"
+  ]
+ },
+ "trec-202211": {
+  "summary": "A 63-year-old man has unintentional weight loss and postprandial epigastric discomfort. Endoscopy shows diffuse-type gastric adenocarcinoma with signet-ring cells.",
+  "conditions": [
+   "Gastric adenocarcinoma",
+   "Signet-ring cell carcinoma of the stomach",
+   "Diffuse-type gastric cancer",
+   "Stomach cancer",
+   "Gastric cancer",
+   "Gastric carcinoma"
+  ]
+ },
+ "trec-202212": {
+  "summary": "A 47-year-old man with chronic asbestos exposure has biopsy-confirmed asbestosis with lower-lobe-predominant pulmonary fibrosis, diffuse pleural thickening, and bilateral pleural effusions. He has chronic cough and progressive dyspnea; he also smokes and has hypertension and osteoarthritis.",
+  "conditions": [
+   "Asbestosis",
+   "Asbestos-related pulmonary fibrosis",
+   "Interstitial lung disease",
+   "Pulmonary fibrosis",
+   "Pleural thickening",
+   "Pleural effusion",
+   "Asbestos-related pleural disease",
+   "Occupational lung disease",
+   "Asbestos exposure",
+   "Progressive dyspnea",
+   "Chronic cough",
+   "Tobacco use",
+   "Hypertension",
+   "Osteoarthritis"
+  ]
+ },
+ "trec-202213": {
+  "summary": "A 24-year-old man with infertility after 18 months of trying to conceive has a 47,XXY karyotype consistent with Klinefelter syndrome. Exam findings include bilateral gynecomastia and abnormally long lower extremities; semen analysis and hormone levels are not provided.",
+  "conditions": [
+   "Klinefelter syndrome",
+   "Male infertility",
+   "47,XXY karyotype",
+   "Impaired spermatogenesis",
+   "Azoospermia",
+   "Primary testicular insufficiency",
+   "Male hypogonadism",
+   "Fertility preservation",
+   "Testicular sperm extraction",
+   "Gynecomastia"
+  ]
+ },
+ "trec-202214": {
+  "summary": "A 39-year-old man with recurrent gout presents with an acute flare affecting the first metatarsophalangeal joint (podagra). Joint aspiration shows needle-shaped crystals, and he takes allopurinol for prevention.",
+  "conditions": [
+   "Gout",
+   "Acute gouty arthritis",
+   "Recurrent gout",
+   "Podagra",
+   "Hyperuricemia",
+   "Urate-lowering therapy",
+   "Allopurinol treatment"
+  ]
+ },
+ "trec-202215": {
+  "summary": "An 8-year-old boy has Duchenne muscular dystrophy (DMD), confirmed by absent dystrophin on muscle biopsy. He has lower-extremity weakness, difficulty rising from sitting, and calf enlargement, with a family history suggestive of X-linked inheritance.",
+  "conditions": [
+   "Duchenne muscular dystrophy",
+   "Dystrophinopathy",
+   "DMD gene mutation",
+   "X-linked muscular dystrophy",
+   "Progressive muscular weakness",
+   "Proximal muscle weakness",
+   "Calf pseudohypertrophy",
+   "Impaired mobility",
+   "Difficulty rising from sitting",
+   "Pediatric muscular dystrophy"
+  ]
+ },
+ "trec-202216": {
+  "summary": "The findings are most consistent with sarcoidosis, presenting with tender nodules on the shins (erythema nodosum), hilar lymphadenopathy, arthralgias, and probable hepatic involvement. Noncaseating granulomas and an elevated ACE level support the diagnosis.",
+  "conditions": [
+   "Sarcoidosis",
+   "L\u00f6fgren syndrome",
+   "Erythema nodosum",
+   "Pulmonary sarcoidosis",
+   "Hilar lymphadenopathy",
+   "Hepatic sarcoidosis",
+   "Arthralgia",
+   "Granulomatous disease"
+  ]
+ },
+ "trec-202217": {
+  "summary": "A 67-year-old man has slowly progressive, painless visual blurring in both eyes, with difficulty driving at night and loss of the red reflex. The findings are most consistent with bilateral age-related cataracts.",
+  "conditions": [
+   "Age-related cataract",
+   "Bilateral cataract",
+   "Visual impairment",
+   "Blurred vision",
+   "Night vision impairment",
+   "Lens opacity"
+  ]
+ },
+ "trec-202218": {
+  "summary": "A healthy 2-year-old boy has recurrent, itchy rash on the cheeks, trunk, and arms since infancy, with the diaper area and mucosa spared. The presentation is most consistent with atopic dermatitis (eczema).",
+  "conditions": [
+   "Pediatric atopic dermatitis",
+   "Atopic eczema",
+   "Pruritus"
+  ]
+ },
+ "trec-202219": {
+  "summary": "A 7-year-old girl has acute anaphylaxis, likely triggered by an insect sting, with generalized urticaria, wheezing, tachycardia, and hypotension. This is a life-threatening systemic allergic reaction with respiratory and cardiovascular involvement.",
+  "conditions": [
+   "Anaphylaxis",
+   "Hymenoptera venom allergy",
+   "Insect sting allergy",
+   "Venom-induced anaphylaxis",
+   "Acute urticaria",
+   "Anaphylactic shock",
+   "Bronchospasm",
+   "Hypotension",
+   "Pediatric anaphylaxis",
+   "Allergic reaction"
+  ]
+ },
+ "trec-202220": {
+  "summary": "A 49-year-old man has a groin bulge consistent with an inguinal hernia and is scheduled for elective laparoscopic repair. He also has mild, lifestyle-controlled dyslipidemia.",
+  "conditions": [
+   "Inguinal hernia",
+   "Laparoscopic inguinal hernia repair",
+   "Elective hernia surgery",
+   "Dyslipidemia"
+  ]
+ },
+ "trec-202221": {
+  "summary": "A 47-year-old man has progressive, initially left-sided and now bilateral upper-extremity weakness with brisk reflexes and extensor plantar responses, consistent with upper motor neuron involvement. He is being treated with riluzole for amyotrophic lateral sclerosis (ALS); mild gait ataxia is also noted.",
+  "conditions": [
+   "Amyotrophic lateral sclerosis",
+   "Motor neuron disease",
+   "Limb-onset amyotrophic lateral sclerosis",
+   "Upper-extremity weakness",
+   "Upper motor neuron syndrome",
+   "Gait ataxia"
+  ]
+ },
+ "trec-202222": {
+  "summary": "A 15-year-old boy has genetically confirmed fragile X syndrome and mild intellectual disability. He is clinically stable, takes no medications, and has no other reported medical problems.",
+  "conditions": [
+   "Fragile X syndrome",
+   "Intellectual disability",
+   "Learning disability",
+   "FMR1-related disorder",
+   "Developmental disorder"
+  ]
+ },
+ "trec-202223": {
+  "summary": "A 40-year-old woman with confirmed Sj\u00f6gren disease has prominent ocular and oral dryness, including gritty eyes, dry mouth, and difficulty swallowing dry foods. She also reports occasional joint pain and has an elevated ESR.",
+  "conditions": [
+   "Sj\u00f6gren syndrome",
+   "Keratoconjunctivitis sicca",
+   "Dry eye disease",
+   "Xerostomia",
+   "Salivary gland dysfunction",
+   "Dysphagia",
+   "Arthralgia",
+   "Elevated erythrocyte sedimentation rate"
+  ]
+ },
+ "trec-202224": {
+  "summary": "A 4-year-old boy has confirmed oculocutaneous albinism with generalized hair hypopigmentation, iris transillumination, and absent foveal development. Examination also notes small, gray optic nerves.",
+  "conditions": [
+   "Oculocutaneous albinism",
+   "Foveal hypoplasia",
+   "Iris transillumination",
+   "Optic nerve hypoplasia",
+   "Ocular albinism",
+   "Visual impairment",
+   "Hypopigmentation"
+  ]
+ },
+ "trec-202225": {
+  "summary": "A 50-year-old woman has intermittent left otorrhea and conductive hearing loss, with a tympanic membrane perforation and a pearly middle-ear mass concerning for cholesteatoma. Her medical history includes type 2 diabetes, obesity, and hyperlipidemia.",
+  "conditions": [
+   "Middle ear cholesteatoma",
+   "Chronic suppurative otitis media",
+   "Tympanic membrane perforation",
+   "Conductive hearing loss",
+   "Otorrhea",
+   "Chronic otitis media",
+   "Type 2 diabetes mellitus",
+   "Obesity",
+   "Hyperlipidemia"
+  ]
+ },
+ "trec-202226": {
+  "summary": "A 33-year-old woman has newly diagnosed primary adrenal insufficiency (Addison disease), with progressive fatigue, anorexia, weight loss, and skin hyperpigmentation. Her history of Hashimoto thyroiditis suggests autoimmune polyglandular syndrome type 2.",
+  "conditions": [
+   "Primary adrenal insufficiency",
+   "Addison disease",
+   "Autoimmune polyglandular syndrome type 2",
+   "Autoimmune adrenalitis",
+   "Hashimoto thyroiditis",
+   "Hypothyroidism",
+   "Adrenal cortical insufficiency",
+   "Autoimmune endocrine disease"
+  ]
+ },
+ "trec-202227": {
+  "summary": "A healthy 31-year-old woman has early localized Lyme disease after travel in New Hampshire, presenting with an erythema migrans rash on her left arm. She has mild itching without pain or systemic symptoms.",
+  "conditions": [
+   "Lyme disease",
+   "Early localized Lyme disease",
+   "Erythema migrans",
+   "Borrelia burgdorferi infection",
+   "Tick-borne disease"
+  ]
+ },
+ "trec-202228": {
+  "summary": "A 23-year-old woman has recurrent mucocutaneous bleeding, including prolonged epistaxis, heavy menstrual bleeding, and gum bleeding after dental procedures, with a family history of menorrhagia. Increased bleeding time, mildly prolonged partial thromboplastin time, reduced collagen-binding activity, and reduced factor VIII are consistent with von Willebrand disease.",
+  "conditions": [
+   "Von Willebrand disease",
+   "Type 1 von Willebrand disease",
+   "Mucocutaneous bleeding",
+   "Epistaxis",
+   "Heavy menstrual bleeding",
+   "Menorrhagia",
+   "Gingival bleeding",
+   "Postprocedural bleeding",
+   "Reduced von Willebrand factor activity",
+   "Reduced factor VIII activity",
+   "Prolonged bleeding time",
+   "Prolonged partial thromboplastin time"
+  ]
+ },
+ "trec-202229": {
+  "summary": "A 57-year-old man has acute low back pain radiating into the left leg, constipation, and an abnormal perianal reflex, raising concern for cauda equina syndrome. Lumbar spinal MRI is planned; the diagnosis is not yet confirmed.",
+  "conditions": [
+   "Cauda equina syndrome",
+   "Lumbar nerve root compression",
+   "Lumbar disc herniation",
+   "Lumbosacral radiculopathy",
+   "Acute low back pain",
+   "Neurogenic bowel dysfunction",
+   "Lumbar spinal stenosis",
+   "Conus medullaris syndrome",
+   "Spinal canal compression",
+   "Intervertebral disc displacement",
+   "Constipation",
+   "Spinal epidural abscess",
+   "Spinal tumor",
+   "Vertebral fracture"
+  ]
+ },
+ "trec-202230": {
+  "summary": "A 47-year-old woman with knee osteoarthritis has a small knee effusion and an enlarging, tender popliteal swelling associated with calf and knee pain. The presentation is most consistent with a symptomatic Baker cyst (popliteal cyst), possibly related to her osteoarthritis.",
+  "conditions": [
+   "Baker cyst",
+   "Popliteal cyst",
+   "Knee osteoarthritis",
+   "Knee effusion",
+   "Calf pain",
+   "Knee pain",
+   "Ruptured Baker cyst"
+  ]
+ },
+ "trec-202231": {
+  "summary": "The patient has excessive daytime sleepiness with brief refreshing naps, sleep-onset hallucinations, and likely cataplexy. The short sleep latency and rapid REM onset on MSLT are consistent with narcolepsy type 1.",
+  "conditions": [
+   "Narcolepsy type 1",
+   "Narcolepsy with cataplexy",
+   "Cataplexy",
+   "Excessive daytime sleepiness",
+   "Sleep attacks",
+   "Hypnagogic hallucinations",
+   "Sleep-wake disorders",
+   "Rapid eye movement sleep abnormalities"
+  ]
+ },
+ "trec-202232": {
+  "summary": "A 30-year-old man has infertility with azoospermia and bilateral absence of the vas deferens, consistent with obstructive azoospermia. Recurrent childhood and adult respiratory infections, chronic productive cough, dyspnea, digital clubbing, and reduced FEV1 suggest cystic fibrosis with chronic pulmonary involvement.",
+  "conditions": [
+   "Cystic fibrosis",
+   "Congenital bilateral absence of the vas deferens",
+   "Obstructive azoospermia",
+   "Male infertility",
+   "Cystic fibrosis-related lung disease",
+   "Bronchiectasis",
+   "Chronic respiratory infection",
+   "Recurrent pneumonia",
+   "Chronic productive cough",
+   "Impaired pulmonary function"
+  ]
+ },
+ "trec-202233": {
+  "summary": "A 20-year-old man has Marfan syndrome with myopia, tall stature, long limbs and fingers, and characteristic craniofacial features. No cardiovascular or other organ involvement is reported.",
+  "conditions": [
+   "Marfan syndrome",
+   "Aortic root dilatation",
+   "Thoracic aortic aneurysm",
+   "Myopia",
+   "Arachnodactyly",
+   "Dolichostenomelia",
+   "Tall stature",
+   "Craniofacial dysmorphism",
+   "Micrognathia",
+   "Downslanting palpebral fissures",
+   "Malar hypoplasia"
+  ]
+ },
+ "trec-202234": {
+  "summary": "A 17-year-old male has chronic right lateral elbow pain consistent with lateral epicondylitis (tennis elbow), aggravated by activity and resisted gripping. Symptoms have persisted despite several courses of physical therapy and over-the-counter medication.",
+  "conditions": [
+   "Lateral epicondylitis",
+   "Lateral elbow tendinopathy",
+   "Chronic elbow pain",
+   "Common extensor tendon tendinopathy",
+   "Overuse injury of the elbow",
+   "Adolescent sports injury"
+  ]
+ },
+ "trec-202235": {
+  "summary": "A 43-year-old woman with newly painful menstrual cycles has a uniformly enlarged, tender uterus and a diagnosis of adenomyosis. Pregnancy testing is negative, and she is a candidate for hysterectomy.",
+  "conditions": [
+   "Uterine adenomyosis",
+   "Dysmenorrhea",
+   "Uterine enlargement",
+   "Uterine tenderness",
+   "Chronic pelvic pain"
+  ]
+ },
+ "trec-202236": {
+  "summary": "A 47-year-old woman has recurrent, spontaneously resolving dizziness with occasional nausea and unilateral tinnitus, along with documented left-sided sensorineural hearing loss. She has hypothyroidism and vitamin D deficiency treated with medication and supplementation.",
+  "conditions": [
+   "Episodic dizziness",
+   "Sensorineural hearing loss",
+   "Unilateral hearing loss",
+   "Tinnitus",
+   "Vertigo",
+   "Vestibular dysfunction",
+   "M\u00e9ni\u00e8re disease",
+   "Unilateral vestibulopathy",
+   "Vestibular migraine",
+   "Nausea",
+   "Hypothyroidism",
+   "Vitamin D deficiency"
+  ]
+ },
+ "trec-202237": {
+  "summary": "A 47-year-old man has endogenous ACTH-dependent Cushing syndrome, with findings suggestive of a pituitary ACTH-secreting adenoma. Associated problems include proximal muscle weakness, hypertension, weight gain, fatigue, and hyperglycemia.",
+  "conditions": [
+   "Endogenous Cushing syndrome",
+   "Cushing disease",
+   "ACTH-secreting pituitary adenoma",
+   "ACTH-dependent hypercortisolism",
+   "Hypercortisolism",
+   "Proximal muscle weakness",
+   "Cushing myopathy",
+   "Hypertension",
+   "Hyperglycemia",
+   "Type 2 diabetes mellitus",
+   "Weight gain",
+   "Fatigue"
+  ]
+ },
+ "trec-202238": {
+  "summary": "A 60-year-old man has recently developed bilateral upper-extremity action tremor that interferes with drinking and pouring. His tremor improves with small amounts of alcohol, and his mother had similar symptoms; essential tremor is confirmed.",
+  "conditions": [
+   "Essential tremor",
+   "Familial essential tremor",
+   "Upper-extremity tremor",
+   "Action tremor",
+   "Kinetic tremor",
+   "Postural tremor",
+   "Intention tremor"
+  ]
+ },
+ "trec-202239": {
+  "summary": "A 55-year-old woman has osteoporosis confirmed by lumbar spine T-scores below \u22122.5, with a mild T10 compression fracture and occasional back pain. Her risk factors include a sedentary lifestyle and maternal history of hip fracture.",
+  "conditions": [
+   "Osteoporosis",
+   "Postmenopausal osteoporosis",
+   "Thoracic vertebral compression fracture",
+   "Osteoporotic vertebral fracture",
+   "Low bone mineral density",
+   "Back pain",
+   "Fragility fracture",
+   "Fracture risk"
+  ]
+ },
+ "trec-202240": {
+  "summary": "The patient has an inherited mucocutaneous bleeding disorder, most consistent with qualitative von Willebrand disease (type 2), with reduced von Willebrand factor activity and factor VIII. Manifestations include prolonged bleeding after dental extraction, heavy menstrual bleeding, and mild bruising; bleeding improved with desmopressin.",
+  "conditions": [
+   "Von Willebrand disease",
+   "Type 2 von Willebrand disease",
+   "Inherited bleeding disorder",
+   "Qualitative von Willebrand factor deficiency",
+   "Heavy menstrual bleeding",
+   "Postprocedural bleeding",
+   "Dental extraction hemorrhage",
+   "Mucocutaneous bleeding",
+   "Low von Willebrand factor activity",
+   "Reduced von Willebrand factor collagen binding",
+   "Factor VIII deficiency",
+   "Easy bruising"
+  ]
+ },
+ "trec-202241": {
+  "summary": "A 61-year-old man has biopsy-confirmed giant cell arteritis (temporal arteritis), presenting with transient monocular vision loss, jaw claudication, markedly elevated ESR, and constitutional and proximal muscle symptoms. The visual episode raises concern for ischemic ocular involvement, with associated polymyalgia rheumatica also possible.",
+  "conditions": [
+   "Giant cell arteritis",
+   "Temporal arteritis",
+   "Transient monocular vision loss",
+   "Amaurosis fugax",
+   "Ocular ischemia",
+   "Jaw claudication",
+   "Polymyalgia rheumatica",
+   "Ischemic optic neuropathy",
+   "Vision loss",
+   "Elevated erythrocyte sedimentation rate"
+  ]
+ },
+ "trec-202242": {
+  "summary": "A 9-year-old girl has Turner syndrome due to a 45,X karyotype, with short stature and characteristic dysmorphic features. She also has an overweight body habitus.",
+  "conditions": [
+   "Turner syndrome",
+   "Short stature",
+   "Growth failure",
+   "Growth hormone therapy",
+   "45,X monosomy",
+   "Overweight",
+   "Obesity",
+   "Ovarian insufficiency",
+   "Gonadal dysgenesis",
+   "Delayed puberty",
+   "Congenital heart disease",
+   "Aortic coarctation",
+   "Bicuspid aortic valve",
+   "Aortic dilation",
+   "Hypothyroidism",
+   "Autoimmune thyroid disease",
+   "Celiac disease",
+   "Hearing loss",
+   "Renal anomalies",
+   "Hypertension",
+   "Insulin resistance",
+   "Type 2 diabetes mellitus",
+   "Dyslipidemia",
+   "Infertility"
+  ]
+ },
+ "trec-202243": {
+  "summary": "The findings are most consistent with mucocutaneous lichen planus, with symmetric papules on the shins and ankles and oral ulcerative lesions. Biopsy findings support the diagnosis.",
+  "conditions": [
+   "Lichen planus",
+   "Oral lichen planus",
+   "Cutaneous lichen planus",
+   "Mucocutaneous lichen planus"
+  ]
+ },
+ "trec-202244": {
+  "summary": "A 48-year-old man has symptomatic hiatal hernia, with approximately one-third of the stomach herniating through the esophageal hiatus, and persistent heartburn and reflux despite over-the-counter antacids. His BMI is 31 kg/m\u00b2.",
+  "conditions": [
+   "Paraesophageal hiatal hernia",
+   "Hiatal hernia",
+   "Gastroesophageal reflux disease",
+   "Refractory gastroesophageal reflux disease",
+   "Heartburn",
+   "Obesity",
+   "Epigastric pain"
+  ]
+ },
+ "trec-202245": {
+  "summary": "A 15-week-old infant has genetically confirmed Down syndrome (trisomy 21), with characteristic facial features and a single palmar crease. The infant is otherwise healthy, with no other medical problems reported.",
+  "conditions": [
+   "Down syndrome (trisomy 21)"
+  ]
+ },
+ "trec-202246": {
+  "summary": "A 38-year-old man has PCR-confirmed acute COVID-19 with cough, low-grade fever, chills, fatigue, and myalgia for three days. Vital signs are stable, and myalgia improves with acetaminophen.",
+  "conditions": [
+   "COVID-19",
+   "Acute SARS-CoV-2 infection",
+   "Mild COVID-19",
+   "Outpatient COVID-19",
+   "Cough",
+   "Fever",
+   "Myalgia",
+   "Fatigue"
+  ]
+ },
+ "trec-202247": {
+  "summary": "A 41-year-old woman has sun-aggravated facial redness with papules, pustules, and telangiectasias, consistent with papulopustular rosacea with erythematotelangiectatic features. She is otherwise healthy and does not plan future pregnancies.",
+  "conditions": [
+   "Rosacea",
+   "Papulopustular rosacea",
+   "Erythematotelangiectatic rosacea",
+   "Facial erythema",
+   "Facial telangiectasia",
+   "Inflammatory facial dermatosis",
+   "Acneiform eruption",
+   "Photosensitivity"
+  ]
+ },
+ "trec-202248": {
+  "summary": "A 20-year-old man with hemophilia A (FVIII activity 40%) has persistent bleeding after tooth extraction despite direct pressure, with tachycardia and low blood pressure. He is treated with FVIII and is planning surgical excision of a left-arm lipoma.",
+  "conditions": [
+   "Hemophilia A",
+   "Factor VIII deficiency",
+   "Post-extraction bleeding",
+   "Oral hemorrhage",
+   "Hemophilia-related bleeding",
+   "Factor VIII replacement therapy",
+   "Perioperative hemostasis",
+   "Dental surgery in hemophilia",
+   "Surgical bleeding",
+   "Lipoma"
+  ]
+ },
+ "trec-202249": {
+  "summary": "The findings are most consistent with dermatomyositis, with progressive proximal muscle weakness and significant oropharyngeal dysphagia. Positive anti-MDA5 and anti-Jo-1 antibodies may indicate a higher risk of associated interstitial lung disease or an antisynthetase overlap phenotype.",
+  "conditions": [
+   "Dermatomyositis",
+   "Dysphagia",
+   "Idiopathic inflammatory myopathy",
+   "Anti-MDA5-positive dermatomyositis",
+   "Proximal muscle weakness",
+   "Antisynthetase syndrome",
+   "Anti-Jo-1-positive myositis",
+   "Oropharyngeal dysphagia",
+   "Inflammatory myopathy-associated interstitial lung disease",
+   "Aspiration"
+  ]
+ },
+ "trec-202250": {
+  "summary": "A 70-year-old man has progressive memory loss, disorientation, and difficulty with instrumental daily activities, with a diagnosis of Alzheimer disease supported by NIA-AA criteria and MRI showing cortical and hippocampal atrophy. His medical history includes hypertension, hyperlipidemia, and type 2 diabetes mellitus.",
+  "conditions": [
+   "Alzheimer disease",
+   "Alzheimer disease dementia",
+   "Mild-to-moderate Alzheimer disease",
+   "Cognitive impairment",
+   "Memory impairment",
+   "Progressive dementia",
+   "Disorientation",
+   "Hippocampal atrophy",
+   "Cerebral cortical atrophy",
+   "Hypertension",
+   "Type 2 diabetes mellitus",
+   "Hyperlipidemia"
+  ]
+ }
+}
