@@ -1,0 +1,24 @@
+Some weights of BertForSequenceClassification were not initialized from the model checkpoint at ncbi/MedCPT-Cross-Encoder and are newly initialized because the shapes did not match:
+- classifier.weight: found shape torch.Size([1, 768]) in the checkpoint and torch.Size([3, 768]) in the model instantiated
+- classifier.bias: found shape torch.Size([1]) in the checkpoint and torch.Size([3]) in the model instantiated
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+sweep_lora_lr1e-4: 28668 pairs from 60 patients, 3584 steps, lr 0.0001, 592,131 trainable params, NVIDIA A100-SXM4-40GB
+{"step": 200, "epoch": 0.11160714285714286, "train_loss": 1.0846862068772316, "val_ndcg_search": 0.6078296564531257, "val_ndcg_oracle": 0.7179003978051353, "val_macro_f1": 0.520462800750039, "elapsed_sec": 15.63219428062439}
+{"step": 400, "epoch": 0.22321428571428573, "train_loss": 0.8678036171197892, "val_ndcg_search": 0.6491107881727143, "val_ndcg_oracle": 0.75384452018628, "val_macro_f1": 0.5623503124998878, "elapsed_sec": 30.931720495224}
+{"step": 600, "epoch": 0.33482142857142855, "train_loss": 0.8088431234657765, "val_ndcg_search": 0.6269630952031278, "val_ndcg_oracle": 0.7705773614706247, "val_macro_f1": 0.47933050670492, "elapsed_sec": 46.20876693725586}
+{"step": 800, "epoch": 0.44642857142857145, "train_loss": 0.7709961280226707, "val_ndcg_search": 0.6483021492556504, "val_ndcg_oracle": 0.7670691254722725, "val_macro_f1": 0.5929260133805588, "elapsed_sec": 61.26632618904114}
+{"step": 1000, "epoch": 0.5580357142857143, "train_loss": 0.7641145668923854, "val_ndcg_search": 0.6565343422836991, "val_ndcg_oracle": 0.773123568236403, "val_macro_f1": 0.53070008213109, "elapsed_sec": 76.29218006134033}
+{"step": 1200, "epoch": 0.6696428571428571, "train_loss": 0.7563791710138321, "val_ndcg_search": 0.6201078379996269, "val_ndcg_oracle": 0.7887104230560962, "val_macro_f1": 0.5234186006144255, "elapsed_sec": 91.4162335395813}
+{"step": 1400, "epoch": 0.78125, "train_loss": 0.7231332424283028, "val_ndcg_search": 0.6199292527565379, "val_ndcg_oracle": 0.7876739537935703, "val_macro_f1": 0.5500334255990363, "elapsed_sec": 106.37467002868652}
+{"step": 1600, "epoch": 0.8928571428571429, "train_loss": 0.7147919262200594, "val_ndcg_search": 0.6341646243850979, "val_ndcg_oracle": 0.7804182399611995, "val_macro_f1": 0.5453237047830828, "elapsed_sec": 121.39099335670471}
+{"step": 1800, "epoch": 1.0044642857142858, "train_loss": 0.7349621731042862, "val_ndcg_search": 0.6175368772579752, "val_ndcg_oracle": 0.7858162463653598, "val_macro_f1": 0.5357057638205297, "elapsed_sec": 136.42649173736572}
+{"step": 2000, "epoch": 1.1160714285714286, "train_loss": 0.7020503997057677, "val_ndcg_search": 0.5955120526607794, "val_ndcg_oracle": 0.7879651108085818, "val_macro_f1": 0.581178857207258, "elapsed_sec": 151.48135781288147}
+{"step": 2200, "epoch": 1.2276785714285714, "train_loss": 0.6993182823061943, "val_ndcg_search": 0.6146454465608756, "val_ndcg_oracle": 0.7892446459559808, "val_macro_f1": 0.5844457461098407, "elapsed_sec": 166.47086095809937}
+{"step": 2400, "epoch": 1.3392857142857142, "train_loss": 0.7054191901534795, "val_ndcg_search": 0.6312600722157186, "val_ndcg_oracle": 0.786514905044484, "val_macro_f1": 0.5843678776911941, "elapsed_sec": 181.4790427684784}
+{"step": 2600, "epoch": 1.4508928571428572, "train_loss": 0.6830729614943266, "val_ndcg_search": 0.6379089647414655, "val_ndcg_oracle": 0.7922547551640388, "val_macro_f1": 0.5890046280412026, "elapsed_sec": 196.50282192230225}
+{"step": 2800, "epoch": 1.5625, "train_loss": 0.6989997562021018, "val_ndcg_search": 0.6228691422485473, "val_ndcg_oracle": 0.7863727580006098, "val_macro_f1": 0.6164343953438537, "elapsed_sec": 211.47459077835083}
+{"step": 3000, "epoch": 1.6741071428571428, "train_loss": 0.6636850433051587, "val_ndcg_search": 0.6206328750436095, "val_ndcg_oracle": 0.7881423417819554, "val_macro_f1": 0.6031710642214565, "elapsed_sec": 226.4520537853241}
+{"step": 3200, "epoch": 1.7857142857142858, "train_loss": 0.6666608680784702, "val_ndcg_search": 0.6141792263435261, "val_ndcg_oracle": 0.7904816827428119, "val_macro_f1": 0.6156809081856575, "elapsed_sec": 241.47361016273499}
+{"step": 3400, "epoch": 1.8973214285714286, "train_loss": 0.646542636603117, "val_ndcg_search": 0.6193353962194854, "val_ndcg_oracle": 0.7906881022283158, "val_macro_f1": 0.5832529703947398, "elapsed_sec": 256.48572301864624}
+{"step": 3584, "epoch": 2.0, "train_loss": 0.6822585403595282, "val_ndcg_search": 0.6112390171738402, "val_ndcg_oracle": 0.7928319705278162, "val_macro_f1": 0.5849863970299823, "elapsed_sec": 270.3821256160736}
+sweep_lora_lr1e-4 done. test50 nDCG@10 search 0.652, labelled pool 0.765

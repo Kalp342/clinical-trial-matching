@@ -1,0 +1,54 @@
+nohup: ignoring input
+=== zeroshot 19:35:15
+zeroshot done. test50 nDCG@10 search 0.653, labelled pool 0.721
+=== sweep_full_lr1e-5 19:35:26
+sweep_full_lr1e-5 done. test50 nDCG@10 search 0.668, labelled pool 0.796
+=== sweep_full_lr2e-5 19:40:45
+sweep_full_lr2e-5 done. test50 nDCG@10 search 0.676, labelled pool 0.787
+=== sweep_full_lr5e-5 19:46:05
+sweep_full_lr5e-5 done. test50 nDCG@10 search 0.667, labelled pool 0.785
+=== sweep_lora_lr1e-4 19:51:24
+sweep_lora_lr1e-4 done. test50 nDCG@10 search 0.652, labelled pool 0.765
+=== sweep_lora_lr3e-4 19:56:08
+sweep_lora_lr3e-4 done. test50 nDCG@10 search 0.663, labelled pool 0.775
+=== sweep_lora_lr1e-3 20:00:52
+sweep_lora_lr1e-3 done. test50 nDCG@10 search 0.624, labelled pool 0.764
+=== full_s1 20:05:37
+full_s1 done. test50 nDCG@10 search 0.660, labelled pool 0.797
+=== lora_s1 20:10:56
+lora_s1 done. test50 nDCG@10 search 0.651, labelled pool 0.783
+=== full_s2 20:15:41
+full_s2 done. test50 nDCG@10 search 0.661, labelled pool 0.789
+=== lora_s2 20:21:01
+lora_s2 done. test50 nDCG@10 search 0.650, labelled pool 0.750
+=== n10_s0 20:25:46
+n10_s0 done. test50 nDCG@10 search 0.628, labelled pool 0.750
+=== n10_s1 20:26:50
+n10_s1 done. test50 nDCG@10 search 0.635, labelled pool 0.756
+=== n10_s2 20:27:54
+n10_s2 done. test50 nDCG@10 search 0.662, labelled pool 0.761
+=== n25_s0 20:28:58
+n25_s0 done. test50 nDCG@10 search 0.665, labelled pool 0.779
+=== n25_s1 20:31:21
+n25_s1 done. test50 nDCG@10 search 0.657, labelled pool 0.787
+=== n25_s2 20:33:43
+n25_s2 done. test50 nDCG@10 search 0.661, labelled pool 0.788
+=== n40_s0 20:36:06
+n40_s0 done. test50 nDCG@10 search 0.680, labelled pool 0.789
+=== n40_s1 20:39:43
+n40_s1 done. test50 nDCG@10 search 0.691, labelled pool 0.800
+=== n40_s2 20:43:19
+n40_s2 done. test50 nDCG@10 search 0.675, labelled pool 0.787
+=== jevpairs_trec_s0 20:46:55
+jevpairs_trec_s0 done. test50 nDCG@10 search 0.652, labelled pool 0.762
+=== jevpairs_jev_s0 20:47:45
+jevpairs_jev_s0 done. test50 nDCG@10 search 0.660, labelled pool 0.770
+=== jevpairs_trec_s1 20:48:34
+jevpairs_trec_s1 done. test50 nDCG@10 search 0.645, labelled pool 0.770
+=== jevpairs_jev_s1 20:49:24
+jevpairs_jev_s1 done. test50 nDCG@10 search 0.651, labelled pool 0.769
+=== jevpairs_trec_s2 20:50:13
+jevpairs_trec_s2 done. test50 nDCG@10 search 0.661, labelled pool 0.784
+=== jevpairs_jev_s2 20:51:03
+jevpairs_jev_s2 done. test50 nDCG@10 search 0.663, labelled pool 0.786
+all done 20:51:52

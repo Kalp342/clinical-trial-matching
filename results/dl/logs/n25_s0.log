@@ -1,0 +1,15 @@
+Some weights of BertForSequenceClassification were not initialized from the model checkpoint at ncbi/MedCPT-Cross-Encoder and are newly initialized because the shapes did not match:
+- classifier.weight: found shape torch.Size([1, 768]) in the checkpoint and torch.Size([3, 768]) in the model instantiated
+- classifier.bias: found shape torch.Size([1]) in the checkpoint and torch.Size([3]) in the model instantiated
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+lr auto: 2e-05 (val nDCG@10 0.661)
+n25_s0: 11861 pairs from 25 patients, 1484 steps, lr 2e-05, 109,484,547 trainable params, NVIDIA A100-SXM4-40GB
+{"step": 200, "epoch": 0.2695417789757412, "train_loss": 0.8993512156605721, "val_ndcg_search": 0.6240475130324784, "val_ndcg_oracle": 0.7526062233610251, "val_macro_f1": 0.5135035316512163, "elapsed_sec": 17.683502197265625}
+{"step": 400, "epoch": 0.5390835579514824, "train_loss": 0.7264037509262562, "val_ndcg_search": 0.6150436052907422, "val_ndcg_oracle": 0.8003342385936663, "val_macro_f1": 0.5231846144895003, "elapsed_sec": 34.9871609210968}
+{"step": 600, "epoch": 0.8086253369272237, "train_loss": 0.7000041420757771, "val_ndcg_search": 0.6511929578843928, "val_ndcg_oracle": 0.79160330043034, "val_macro_f1": 0.5587591440476666, "elapsed_sec": 52.067702293395996}
+{"step": 800, "epoch": 1.0781671159029649, "train_loss": 0.6417182138562203, "val_ndcg_search": 0.621679769417148, "val_ndcg_oracle": 0.7821605045883794, "val_macro_f1": 0.5716071218016744, "elapsed_sec": 69.36068058013916}
+{"step": 1000, "epoch": 1.3477088948787062, "train_loss": 0.5969295926392079, "val_ndcg_search": 0.6437286538802133, "val_ndcg_oracle": 0.7836760126232697, "val_macro_f1": 0.5697931633862946, "elapsed_sec": 86.4182014465332}
+{"step": 1200, "epoch": 1.6172506738544474, "train_loss": 0.6049594331532717, "val_ndcg_search": 0.6433228593526183, "val_ndcg_oracle": 0.7840874088754327, "val_macro_f1": 0.5715686357395339, "elapsed_sec": 103.54267501831055}
+{"step": 1400, "epoch": 1.8867924528301887, "train_loss": 0.5471883709728718, "val_ndcg_search": 0.6458092063638429, "val_ndcg_oracle": 0.7937308474392899, "val_macro_f1": 0.5805688335246063, "elapsed_sec": 120.72132778167725}
+{"step": 1484, "epoch": 2.0, "train_loss": 0.5992725732780638, "val_ndcg_search": 0.6527302064983829, "val_ndcg_oracle": 0.8016001962817716, "val_macro_f1": 0.578652320877249, "elapsed_sec": 128.52440929412842}
+n25_s0 done. test50 nDCG@10 search 0.665, labelled pool 0.779

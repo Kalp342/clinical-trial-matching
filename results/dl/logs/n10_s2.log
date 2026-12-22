@@ -1,0 +1,10 @@
+Some weights of BertForSequenceClassification were not initialized from the model checkpoint at ncbi/MedCPT-Cross-Encoder and are newly initialized because the shapes did not match:
+- classifier.weight: found shape torch.Size([1, 768]) in the checkpoint and torch.Size([3, 768]) in the model instantiated
+- classifier.bias: found shape torch.Size([1]) in the checkpoint and torch.Size([3]) in the model instantiated
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+lr auto: 2e-05 (val nDCG@10 0.661)
+n10_s2: 4634 pairs from 10 patients, 580 steps, lr 2e-05, 109,484,547 trainable params, NVIDIA A100-SXM4-40GB
+{"step": 200, "epoch": 0.6896551724137931, "train_loss": 0.8444347910583019, "val_ndcg_search": 0.5965059225908191, "val_ndcg_oracle": 0.7757197129821575, "val_macro_f1": 0.5781751084154338, "elapsed_sec": 17.80719494819641}
+{"step": 400, "epoch": 1.3793103448275863, "train_loss": 0.6912025980651378, "val_ndcg_search": 0.6188764588598141, "val_ndcg_oracle": 0.7677838406967898, "val_macro_f1": 0.5403674080712461, "elapsed_sec": 35.26674222946167}
+{"step": 580, "epoch": 2.0, "train_loss": 0.6179678219060103, "val_ndcg_search": 0.6298719082044136, "val_ndcg_oracle": 0.7711810378445062, "val_macro_f1": 0.5539183544239156, "elapsed_sec": 51.050068855285645}
+n10_s2 done. test50 nDCG@10 search 0.662, labelled pool 0.761

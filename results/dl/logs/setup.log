@@ -1,0 +1,9 @@
+nohup: ignoring input
+-rw-r--r--. 1 kpp10037 kpp10037 137406767 Dec 21 19:32 data/trec_2021/corpus.jsonl
+-rw-r--r--. 1 kpp10037 kpp10037 138075558 Dec 21 19:32 data/trec_2022/corpus.jsonl
+train   28668 pairs, 28668 labelled, 60 patients
+val       702 pairs, 642 labelled, 15 patients
+test     2318 pairs, 2219 labelled, 50 patients
+labels 1
+2.5.1+cu124 True 4.46.3 0.13.2
+SETUP_OK

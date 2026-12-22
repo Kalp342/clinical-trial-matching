@@ -1,0 +1,49 @@
+nohup: ignoring input
+skip zeroshot
+skip sweep_full_lr1e-5
+skip sweep_full_lr2e-5
+skip sweep_full_lr5e-5
+skip sweep_lora_lr1e-4
+skip sweep_lora_lr3e-4
+skip sweep_lora_lr1e-3
+skip full_s1
+skip lora_s1
+skip full_s2
+skip lora_s2
+skip n10_s0
+skip n10_s1
+skip n10_s2
+skip n25_s0
+skip n25_s1
+skip n25_s2
+skip n40_s0
+skip n40_s1
+skip n40_s2
+skip jevpairs_trec_s0
+skip jevpairs_jev_s0
+skip jevpairs_trec_s1
+skip jevpairs_jev_s1
+skip jevpairs_trec_s2
+skip jevpairs_jev_s2
+skip critfirst_s0
+skip critfirst_s1
+skip critfirst_s2
+=== lora_r4_s0 02:15:06
+lora_r4_s0 done. test50 nDCG@10 search 0.643, labelled pool 0.761
+=== lora_r64_s0 02:20:03
+lora_r64_s0 done. test50 nDCG@10 search 0.655, labelled pool 0.764
+=== lora_all16_s0 02:24:48
+lora_all16_s0 done. test50 nDCG@10 search 0.638, labelled pool 0.771
+=== lora_r4_s1 02:31:47
+lora_r4_s1 done. test50 nDCG@10 search 0.649, labelled pool 0.742
+=== lora_r64_s1 02:36:33
+lora_r64_s1 done. test50 nDCG@10 search 0.674, labelled pool 0.778
+=== lora_all16_s1 02:41:18
+lora_all16_s1 done. test50 nDCG@10 search 0.652, labelled pool 0.778
+=== lora_r4_s2 02:48:18
+lora_r4_s2 done. test50 nDCG@10 search 0.658, labelled pool 0.754
+=== lora_r64_s2 02:53:04
+lora_r64_s2 done. test50 nDCG@10 search 0.659, labelled pool 0.770
+=== lora_all16_s2 02:57:49
+lora_all16_s2 done. test50 nDCG@10 search 0.659, labelled pool 0.796
+all done 03:04:49

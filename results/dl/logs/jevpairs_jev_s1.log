@@ -1,0 +1,10 @@
+Some weights of BertForSequenceClassification were not initialized from the model checkpoint at ncbi/MedCPT-Cross-Encoder and are newly initialized because the shapes did not match:
+- classifier.weight: found shape torch.Size([1, 768]) in the checkpoint and torch.Size([3, 768]) in the model instantiated
+- classifier.bias: found shape torch.Size([1]) in the checkpoint and torch.Size([3]) in the model instantiated
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+lr auto: 2e-05 (val nDCG@10 0.661)
+jevpairs_jev_s1: 3322 pairs from 60 patients, 416 steps, lr 2e-05, 109,484,547 trainable params, NVIDIA A100-SXM4-40GB
+{"step": 200, "epoch": 0.9615384615384616, "train_loss": 0.8391899582743645, "val_ndcg_search": 0.5875595222568443, "val_ndcg_oracle": 0.7857503510400373, "val_macro_f1": 0.5795980496521076, "elapsed_sec": 17.636414051055908}
+{"step": 400, "epoch": 1.9230769230769231, "train_loss": 0.6705134493112564, "val_ndcg_search": 0.6077021591654321, "val_ndcg_oracle": 0.8065856070357501, "val_macro_f1": 0.6152251603494643, "elapsed_sec": 34.901599645614624}
+{"step": 416, "epoch": 2.0, "train_loss": 0.697562150657177, "val_ndcg_search": 0.6093610832028943, "val_ndcg_oracle": 0.8059354880808808, "val_macro_f1": 0.612429760849416, "elapsed_sec": 37.49632167816162}
+jevpairs_jev_s1 done. test50 nDCG@10 search 0.651, labelled pool 0.769
